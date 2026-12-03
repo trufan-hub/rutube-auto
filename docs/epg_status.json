@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-03T02:26:14.118829+00:00",
+  "updated_at": "2026-12-03T08:33:55.830902+00:00",
   "catalog_channels": 179,
-  "guide_channels": 100,
-  "programmes": 11795,
-  "descriptions": 10792,
+  "guide_channels": 101,
+  "programmes": 11574,
+  "descriptions": 10650,
   "subtitles": 0,
   "genres": 0,
   "provider_logo_count": 99,
   "cached_logo_count": 107,
   "logo_registry_count": 107,
   "added_to_m3u": 107,
-  "compressed_bytes": 885815,
-  "uncompressed_bytes": 9387175,
+  "compressed_bytes": 965362,
+  "uncompressed_bytes": 9346850,
   "feeds": {
     "IPTVX": {
       "url": "https://iptvx.one/EPG",
-      "source_channels": 4389,
-      "matched_channels": 97,
-      "new_channels": 97
+      "source_channels": 4388,
+      "matched_channels": 98,
+      "new_channels": 98
     },
     "EPG.ONE": {
       "url": "https://epg.one/epg2.xml.gz",
