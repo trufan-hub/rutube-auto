@@ -21,6 +21,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from logo_cache import merge_logos, add_logos_to_playlist, save_registry
+from epg_schedule import merge_schedule, coverage
 
 CATALOG = Path("docs/rutube.m3u")
 MATCH_REPORT = Path("docs/epg_report.csv")
@@ -107,7 +108,9 @@ class PrefixReader:
 def parse_url(url, channels, utc_date, provider):
     request = Request(url, headers={
         "User-Agent": UA,
-        "Accept": "application/xml,application/gzip,*/*"
+        "Accept": "application/xml,application/gzip,*/*",
+        "Cache-Control": "no-cache",
+        "Pragma": "no-cache"
     })
     with urlopen(request, timeout=70) as response:
         head = response.read(2)
@@ -130,7 +133,7 @@ def parse_provider(stream, channels, utc_date, provider):
         by_name[normalize(ch["name"])].append(ch)
 
     start_day = (utc_date - timedelta(days=1)).strftime("%Y%m%d")
-    end_day = (utc_date + timedelta(days=4)).strftime("%Y%m%d")
+    end_day = (utc_date + timedelta(days=7)).strftime("%Y%m%d")
     selected_source_ids = {}
     found_programmes = defaultdict(list)
     found_icons = {}
@@ -222,33 +225,18 @@ def main():
                     logos.setdefault(cid, image_url)
                 added = 0
                 for cid, entries in programmes.items():
-                    if cid not in combined and entries:
-                        combined[cid] = entries
-                        added += 1
-                    elif cid in combined and entries:
-                        # Supplement missing descriptions from another feed only
-                        # when BOTH airtime and title agree; never mismatch shows.
-                        by_airing = defaultdict(list)
-                        for candidate in entries:
-                            by_airing[(candidate[0][:14], normalize(candidate[2]))].append(candidate)
-                        for index, existing in enumerate(combined[cid]):
-                            if existing[4]:
-                                continue
-                            matches = by_airing.get(
-                                (existing[0][:14], normalize(existing[2])), []
-                            )
-                            if len(matches) == 1 and matches[0][4]:
-                                supplement = matches[0]
-                                combined[cid][index] = (
-                                    existing[:4] + supplement[4:6]
-                                    + (existing[6] or supplement[6],
-                                       existing[7] or supplement[7],
-                                       existing[8] or supplement[8])
-                                )
+                    if not entries:
+                        continue
+                    merged = merge_schedule(combined.get(cid, []), entries, normalize)
+                    if merged:
+                        if cid not in combined:
+                            added += 1
+                        combined[cid] = merged
                 sources[label] = {
                     "url": url, "source_channels": count,
                     "matched_channels": len(programmes),
-                    "new_channels": added
+                    "new_channels": added,
+                    "coverage": coverage(programmes, now)
                 }
                 print(label + ": " + json.dumps(sources[label]))
                 break
@@ -258,6 +246,9 @@ def main():
                 errors.append(error)
                 print("WARNING: " + error)
     total_events = sum(len(p) for p in combined.values())
+    guide_coverage = coverage(combined, now)
+    if guide_coverage["channels_24h"] * 100 < len(combined) * 70:
+        errors.append("EPG coverage degraded: fewer than 70% of scheduled channels have 24 hours of continuous programme data")
     # Prevent a transient upstream outage from publishing a sharply reduced EPG.
     if STATUS.exists():
         previous = json.loads(STATUS.read_text(encoding="utf-8"))
@@ -344,6 +335,7 @@ def main():
         "added_to_m3u": logo_counts["docs/rutube.m3u"],
         "compressed_bytes": OUTPUT.stat().st_size,
         "uncompressed_bytes": Path("docs/guide.xml").stat().st_size,
+        "coverage": guide_coverage,
         "feeds": sources,
         "warnings": errors,
     }

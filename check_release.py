@@ -15,6 +15,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from logo_cache import read_registry, safe_logo_url, validate_local_registry
+from epg_schedule import coverage
 
 ROOT = Path("docs")
 PLAYLISTS = (
@@ -126,6 +127,18 @@ def main():
     updated_at = datetime.fromisoformat(status["updated_at"])
     age = (datetime.now(timezone.utc) - updated_at).total_seconds()
     require(0 <= age < 3 * 3600, "Generated EPG is not current")
+    schedules = {}
+    for item in programmes:
+        schedules.setdefault(item.get("channel"), []).append(
+            (item.get("start"), item.get("stop"))
+        )
+    # Measure real future airtime, not the timestamp of the generated file.
+    measured = coverage(schedules, updated_at)
+    require(status.get("coverage") == measured, "EPG horizon report does not match XMLTV")
+    require(measured["future_channels"] * 100 >= len(active) * 80,
+            "EPG expired for more than 20% of scheduled channels")
+    if measured["channels_24h"] * 100 < len(active) * 70:
+        print("WARNING: short EPG horizon; upstream providers need fresh schedules")
     print(json.dumps({
         "result": "PASS", "project": HOME,
         "channels": len(primary), "guide_channels": len(active),
