@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:41:49.410986+00:00",
+  "updated_at": "2026-12-09T19:06:45.254069+00:00",
   "catalog_channels": 181,
   "guide_channels": 101,
   "programmes": 8857,
@@ -10,8 +10,8 @@
   "cached_logo_count": 108,
   "logo_registry_count": 108,
   "added_to_m3u": 108,
-  "compressed_bytes": 749636,
-  "uncompressed_bytes": 7287733,
+  "compressed_bytes": 748798,
+  "uncompressed_bytes": 7287480,
   "feeds": {
     "IPTVX": {
       "url": "https://iptvx.one/EPG",
