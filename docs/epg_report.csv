@@ -18,6 +18,7 @@ CGTN Русский,rtv.f785d738a845cc80658e887843a18ed9,yes,IPTVX:exact_name
 Вдох,rtv.988ec7330fa38c8a1e5980ba7d02dbbe,no,no_current_programme
 Охотник и рыболов,rtv.1da5d92af8c55b16241f1eb12a27f00c,yes,EPG.ONE:exact_name
 Документалки и шоу,rtv.eddcc86d1dee0b5def546ea388eb38ea,no,no_current_programme
+Animal Planet,rtv.4004c8f6817b9ae1bd0d418905ae2b02,yes,IPTVX:exact_name
 Discovery Channel,rtv.6422d62f7e1f87bc3aec45b462cd89ea,yes,IPTVX:exact_name
 Travel Channel HD,rtv.4196566bc9c3b7b854074ad1a9a2db36,yes,IPTVX:exact_name
 Investigation Discovery,rtv.a91d58870b9a0d23b2309d020ac4b354,yes,EPG.ONE:exact_name
@@ -29,6 +30,8 @@ TLC,rtv.7c3d1a4cc0b4dff1176aa2dbb0b90000,yes,IPTVX:exact_name
 Киножелезо,rtv.4965b7b928c4a143d708ab424be01d37,yes,IPTVX:exact_name
 Кинолаффка,rtv.3b7d1499da9396462bfd17282d758d30,yes,IPTVX:exact_name
 Кино и Жизнь,rtv.09e51eefa939595a4ac67182c6fb3e4e,yes,IPTVX:exact_name
+Fox,rtv.bcf8e82a331067e567f765d65ed52b21,yes,IPTVX:exact_name
+Fox Life,rtv.f27b804a6f805cb66ff83d4930bd17ff,yes,IPTVX:exact_name
 Мелодрамы,rtv.73cbe695b3c624629c2ff056e38ead75,no,no_current_programme
 Дорамы,rtv.5e3edd063411550ed6b67a8c0d7c96ea,no,no_current_programme
 Фэнтези фильмы,rtv.40fce8bc38735c864c0369228a72e59b,no,no_current_programme
