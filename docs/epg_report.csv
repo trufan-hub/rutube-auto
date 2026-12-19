@@ -16,12 +16,12 @@ CGTN Русский,rtv.f785d738a845cc80658e887843a18ed9,yes,IPTVX:exact_name
 Нано ТВ,rtv.cf958b6c9ae4504be5fc2c1de358a017,yes,IPTVX:exact_name
 Большая азия,rtv.495ab964b755baa2c9fc7481a2e40f7d,yes,IPTVX:exact_name
 Вдох,rtv.988ec7330fa38c8a1e5980ba7d02dbbe,no,no_current_programme
-Охотник и рыболов,rtv.1da5d92af8c55b16241f1eb12a27f00c,yes,EPG.ONE:exact_name
+Охотник и рыболов,rtv.1da5d92af8c55b16241f1eb12a27f00c,yes,cached_previous_match
 Документалки и шоу,rtv.eddcc86d1dee0b5def546ea388eb38ea,no,no_current_programme
 Animal Planet,rtv.4004c8f6817b9ae1bd0d418905ae2b02,yes,IPTVX:exact_name
 Discovery Channel,rtv.6422d62f7e1f87bc3aec45b462cd89ea,yes,IPTVX:exact_name
 Travel Channel HD,rtv.4196566bc9c3b7b854074ad1a9a2db36,yes,IPTVX:exact_name
-Investigation Discovery,rtv.a91d58870b9a0d23b2309d020ac4b354,yes,EPG.ONE:exact_name
+Investigation Discovery,rtv.a91d58870b9a0d23b2309d020ac4b354,yes,cached_previous_match
 National Geographic,rtv.2619fc295c16585ef018041d88f14db0,yes,IPTVX:exact_name
 TLC,rtv.7c3d1a4cc0b4dff1176aa2dbb0b90000,yes,IPTVX:exact_name
 Первый библиотечный,rtv.0ec51e679d76f100fc9143dca1e8a197,no,no_current_programme
@@ -67,7 +67,7 @@ HHQ,rtv.2d7fa51716500fba52586d594201777f,no,no_current_programme
 Алмазный край,rtv.ed40abd9d832e9f91ea0e0b0fde36e44,no,no_current_programme
 Плюс минус 16,rtv.99d4597cea881a27cf7dd6e65a74dade,yes,IPTVX:exact_name
 Сургут 86 FHD,rtv.813dc0c5a944559e7e52b840d09a84f6,yes,IPTVX:exact_name
-Сургут 1 FHD,rtv.7a35d5186515db85144d86900ebe1daf,yes,EPG.ONE:exact_name
+Сургут 1 FHD,rtv.7a35d5186515db85144d86900ebe1daf,yes,cached_previous_match
 Барс,rtv.f79ff24ad16cf5f5eb52994647596d13,yes,IPTVX:exact_name
 ЮУРГУ-ТВ,rtv.f6160b4e48cb32b4d5438c66c83b69dc,no,no_current_programme
 Югра,rtv.360eabf2bf139f0a97b971c4b92d09b6,yes,IPTVX:exact_name
@@ -83,7 +83,7 @@ HHQ,rtv.2d7fa51716500fba52586d594201777f,no,no_current_programme
 Вся Уфа,rtv.5a88a8d75565c5cdebeb11d87bfc61e9,yes,IPTVX:exact_name
 Мы,rtv.ee431650738a594119c3516ceda72775,yes,IPTVX:exact_name
 Ника ТВ,rtv.37d722b7752cd193a3f94d71cc9d60f5,yes,IPTVX:exact_name
-Среда,rtv.5fa486bf465c8735fff9f41b372610cc,yes,EPG.ONE:exact_name
+Среда,rtv.5fa486bf465c8735fff9f41b372610cc,yes,cached_previous_match
 UTV,rtv.673b559e08f8b99d65a4e8fbbceb911b,yes,IPTVX:exact_name
 Звезда,rtv.5ab908fccfac5bb43ef2b1e4182256b0,yes,IPTVX:exact_name
 Сангат,rtv.dce1080977de5e89dcbd1dd24d014b4e,no,no_current_programme
@@ -116,7 +116,7 @@ UTV,rtv.673b559e08f8b99d65a4e8fbbceb911b,yes,IPTVX:exact_name
 ТОЛК,rtv.0115cdc35fb5234242a89de98137dca9,yes,IPTVX:exact_name
 ННТВ,rtv.333f94ef9af118c0ac51006243053e07,yes,IPTVX:exact_name
 МТВ Волгоград,rtv.1839496ed8242ed47f5c540e25d4ba3f,yes,IPTVX:exact_name
-Енисей +4 (Орион),rtv.5835cd10c04311e400f2ed19b1b2fe8b,yes,EPG.ONE:exact_name
+Енисей +4 (Орион),rtv.5835cd10c04311e400f2ed19b1b2fe8b,yes,cached_previous_match
 БСТ,rtv.92aa15b4975d9f63c4e0b82e3b7af463,yes,IPTVX:exact_name
 Юрган,rtv.601ca3d760de90391c18772e43d5190e,yes,IPTVX:exact_name
 Царьград,rtv.91815da4edb167b5bd617bae490e57da,no,no_current_programme
