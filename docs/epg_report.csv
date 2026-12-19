@@ -23,7 +23,7 @@ Discovery Channel,rtv.6422d62f7e1f87bc3aec45b462cd89ea,yes,IPTVX:exact_name
 Travel Channel HD,rtv.4196566bc9c3b7b854074ad1a9a2db36,yes,IPTVX:exact_name
 Investigation Discovery,rtv.a91d58870b9a0d23b2309d020ac4b354,yes,EPG.ONE:exact_name
 National Geographic,rtv.2619fc295c16585ef018041d88f14db0,yes,IPTVX:exact_name
-TLC,rtv.7c3d1a4cc0b4dff1176aa2dbb0b90000,yes,cached_previous_match
+TLC,rtv.7c3d1a4cc0b4dff1176aa2dbb0b90000,yes,IPTVX:exact_name
 Первый библиотечный,rtv.0ec51e679d76f100fc9143dca1e8a197,no,no_current_programme
 Загородный International,rtv.406973c72e9d0449feef05ef7811ad01,yes,IPTVX:exact_name
 Тайна,rtv.a11c890a0ec0730ad33bdaaf2d244e1a,yes,IPTVX:exact_name
@@ -83,7 +83,7 @@ HHQ,rtv.2d7fa51716500fba52586d594201777f,no,no_current_programme
 Вся Уфа,rtv.5a88a8d75565c5cdebeb11d87bfc61e9,yes,IPTVX:exact_name
 Мы,rtv.ee431650738a594119c3516ceda72775,yes,IPTVX:exact_name
 Ника ТВ,rtv.37d722b7752cd193a3f94d71cc9d60f5,yes,IPTVX:exact_name
-Среда,rtv.5fa486bf465c8735fff9f41b372610cc,yes,IPTVX:exact_name
+Среда,rtv.5fa486bf465c8735fff9f41b372610cc,yes,EPG.ONE:exact_name
 UTV,rtv.673b559e08f8b99d65a4e8fbbceb911b,yes,IPTVX:exact_name
 Звезда,rtv.5ab908fccfac5bb43ef2b1e4182256b0,yes,IPTVX:exact_name
 Сангат,rtv.dce1080977de5e89dcbd1dd24d014b4e,no,no_current_programme
