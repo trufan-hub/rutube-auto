@@ -12,6 +12,7 @@ Rutube TV,rtv.9ae8e8a6dc58bdad66190475f9872ecd,no,no_current_programme
 2x2,rtv.392b4686b770bae2da6bf5ac4574add5,yes,IPTVX:exact_name
 Суббота!,rtv.310744c10a5809da38aa445c952976da,yes,IPTVX:verified_id
 Ю,rtv.5c9327074e25ca86f3111d4085cbbb65,yes,IPTVX:exact_name
+Че,rtv.5bbff90167d1b1d88fda92376ec7a651,yes,IPTVX:exact_name
 CGTN Русский,rtv.f785d738a845cc80658e887843a18ed9,yes,IPTVX:exact_name
 Нано ТВ,rtv.cf958b6c9ae4504be5fc2c1de358a017,yes,IPTVX:exact_name
 Большая азия,rtv.495ab964b755baa2c9fc7481a2e40f7d,yes,IPTVX:exact_name
@@ -27,8 +28,8 @@ TLC,rtv.7c3d1a4cc0b4dff1176aa2dbb0b90000,yes,IPTVX:exact_name
 Первый библиотечный,rtv.0ec51e679d76f100fc9143dca1e8a197,no,no_current_programme
 Загородный International,rtv.406973c72e9d0449feef05ef7811ad01,yes,IPTVX:exact_name
 Тайна,rtv.a11c890a0ec0730ad33bdaaf2d244e1a,yes,IPTVX:exact_name
-Киножелезо,rtv.4965b7b928c4a143d708ab424be01d37,yes,cached_previous_match
-Кинолаффка,rtv.3b7d1499da9396462bfd17282d758d30,yes,cached_previous_match
+Киножелезо,rtv.4965b7b928c4a143d708ab424be01d37,yes,IPTVX:exact_name
+Кинолаффка,rtv.3b7d1499da9396462bfd17282d758d30,yes,IPTVX:exact_name
 Кино и Жизнь,rtv.09e51eefa939595a4ac67182c6fb3e4e,yes,IPTVX:exact_name
 Fox,rtv.bcf8e82a331067e567f765d65ed52b21,yes,IPTVX:exact_name
 Fox Life,rtv.f27b804a6f805cb66ff83d4930bd17ff,yes,IPTVX:exact_name
@@ -49,7 +50,7 @@ Fox Life,rtv.f27b804a6f805cb66ff83d4930bd17ff,yes,IPTVX:exact_name
 Фильмач,rtv.300560a65014ec501a25b1f79df9ad90,no,no_current_programme
 Apple TV+Action Time,rtv.74bb437ef478a52f42198c50d4241dc7,no,no_current_programme
 Драматические фильмы,rtv.680dfe110840cf882437082b948578d6,no,no_current_programme
-Epic Media Love,rtv.21f3993ed8291b70208aa06c982c731f,yes,cached_previous_match
+Epic Media Love,rtv.21f3993ed8291b70208aa06c982c731f,yes,IPTVX:exact_name
 Epic Media Plus,rtv.0ed0696149c131d3a7349372d730d4e6,yes,cached_previous_match
 Amazon Prime Video mans' club,rtv.99f8f1d827641b766de62fe9023642fa,no,no_current_programme
 Звездные войны,rtv.dcd36c7833f9431e6e6c902515c6c3ac,no,no_current_programme
@@ -127,6 +128,7 @@ UTV,rtv.673b559e08f8b99d65a4e8fbbceb911b,yes,IPTVX:exact_name
 БТВ,rtv.671239d68ada3000a154a68efa0c7813,no,no_current_programme
 Магас,rtv.15bb032337c7425983757d211713eb7d,yes,IPTVX:exact_name
 Первый Ярославский,rtv.b7d879feefadde4e04e516dde89012cd,yes,IPTVX:exact_name
+Первый крымский,rtv.3bbbfe178e58ca0830a701e0624f20d8,yes,IPTVX:exact_name
 ОТР,rtv.faa934385b83f9e8a92f5484defae5fa,yes,IPTVX:exact_name
 Истоки Орёл,rtv.503a8ac5ca6d738f05a147764f70215b,no,no_current_programme
 360,rtv.07beff61e617797db550cc3a5f6ad92b,yes,IPTVX:exact_name
