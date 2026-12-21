@@ -65,7 +65,7 @@ HHQ,rtv.2d7fa51716500fba52586d594201777f,no,no_current_programme
 ОТС HD,rtv.39c5bfe012402990e6402eded8bdc761,yes,IPTVX:exact_name
 Союзный,rtv.46c03b7f1a7255326900f4a60a9b44e0,yes,IPTVX:exact_name
 Новый век,rtv.7748a2530116682fa185a156ce1d09a3,no,no_current_programme
-Алмазный край,rtv.ed40abd9d832e9f91ea0e0b0fde36e44,no,no_current_programme
+Алмазный край,rtv.ed40abd9d832e9f91ea0e0b0fde36e44,yes,IPTVX:exact_name
 Плюс минус 16,rtv.99d4597cea881a27cf7dd6e65a74dade,yes,IPTVX:exact_name
 Сургут 86 FHD,rtv.813dc0c5a944559e7e52b840d09a84f6,yes,IPTVX:exact_name
 Сургут 1 FHD,rtv.7a35d5186515db85144d86900ebe1daf,yes,EPG.ONE:exact_name
@@ -99,7 +99,7 @@ UTV,rtv.673b559e08f8b99d65a4e8fbbceb911b,yes,IPTVX:exact_name
 Ариг Ус 24,rtv.5d9273a93631b87a3bbdc883bb3a58cb,yes,IPTVX:exact_name
 ДОН 24,rtv.72ced5d533f940251e5e4bd5d61f6bc9,yes,IPTVX:exact_name
 АРИС 24,rtv.9b482361d6c845f7d70eafc98356d8bf,yes,IPTVX:exact_name
-ВЕТТА 24,rtv.3053eeaecc60e0adef57b81d3498fdd0,yes,cached_previous_match
+ВЕТТА 24,rtv.3053eeaecc60e0adef57b81d3498fdd0,yes,IPTVX:exact_name
 Мир 24,rtv.43269ba8fb179e298b1e497f557e8d2d,yes,IPTVX:exact_name
 Мир,rtv.afef67d151b5a607dee1ef0aa299a52c,yes,IPTVX:exact_name
 Губерния 33,rtv.52a1592710d8803b0570bfef9d2fbeff,yes,IPTVX:exact_name
@@ -119,7 +119,7 @@ UTV,rtv.673b559e08f8b99d65a4e8fbbceb911b,yes,IPTVX:exact_name
 МТВ Волгоград,rtv.1839496ed8242ed47f5c540e25d4ba3f,yes,IPTVX:exact_name
 Енисей +4 (Орион),rtv.5835cd10c04311e400f2ed19b1b2fe8b,yes,EPG.ONE:exact_name
 БСТ,rtv.92aa15b4975d9f63c4e0b82e3b7af463,yes,IPTVX:exact_name
-Юрган,rtv.601ca3d760de90391c18772e43d5190e,yes,IPTVX:exact_name
+Юрган,rtv.601ca3d760de90391c18772e43d5190e,yes,cached_previous_match
 Царьград,rtv.91815da4edb167b5bd617bae490e57da,no,no_current_programme
 Омск ТВ,rtv.9927a61345cbec5aac6558f6c5454d61,yes,IPTVX:exact_name
 ТБВ,rtv.68b2533a29f7de163842baf1b9dfc17e,no,no_current_programme

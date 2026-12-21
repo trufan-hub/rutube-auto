@@ -1,576 +1,576 @@
 #EXTM3U url-tvg="https://trufan-hub.github.io/rutube-auto/guide.xml"
-# Generated (UTC): 2026-12-21 05:24; source: Dimonovich/TV
+# Generated (UTC): 2026-12-21 14:58; source: Dimonovich/TV
 # EPG requires a matching programme in the provider feed.
 #EXTINF:-1 tvg-id="rtv.9ae8e8a6dc58bdad66190475f9872ecd" tvg-name="Rutube TV" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.9ae8e8a6dc58bdad66190475f9872ecd.png",Rutube TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=xCpTBLkSoYqRlLa5l3_vWA&e=2097796548&scheme=https
+https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=RvR9B-hDTS36Io4KqJhYog&e=2097839191&scheme=https
 #EXTINF:-1 tvg-id="rtv.c58f502c7bb34a8fcdd976b221fca292" tvg-name="Первый канал HD" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.c58f502c7bb34a8fcdd976b221fca292.png",Первый канал HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=MI4x4Cr99rSBYNHxq06HFw&e=2097796548&scheme=https
+https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=loPZ_UWQ4mW8_C2Jh8f0JQ&e=2097839192&scheme=https
 #EXTINF:-1 tvg-id="rtv.c37cd74192c6bc3d6cd6077c0c4fd686" tvg-name="НТВ HD" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.c37cd74192c6bc3d6cd6077c0c4fd686.png",НТВ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=KxdynxbyImX4KpVHwXnxIA&e=2097796549&scheme=https
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=8WcJY5jPzre0unDtupXN2Q&e=2097839193&scheme=https
 #EXTINF:-1 tvg-id="rtv.546602986e6a424d74d594876ddb3f04" tvg-name="ТНТ HD" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.546602986e6a424d74d594876ddb3f04.png",ТНТ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=yAoh14guV9Hrzc_rQBR66Q&e=2097796550&scheme=https
+https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=5jrxpUygBnpIOZ5z1nGHLg&e=2097839193&scheme=https
 #EXTINF:-1 tvg-id="rtv.c801a7087e29a097192d74c270fbc6c1" tvg-name="ТНТ4 HD" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.c801a7087e29a097192d74c270fbc6c1.png",ТНТ4 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=VgTZ9984ixRO3ctC_iCqUA&e=2097796551&scheme=https
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=m6FpFjMV_s6e4y2umv2S3g&e=2097839194&scheme=https
 #EXTINF:-1 tvg-id="rtv.ca70d39eba2e8771358bbcb4bfbad860" tvg-name="Москва-24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.ca70d39eba2e8771358bbcb4bfbad860.png",Москва-24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/ca70d39eba2e8771358bbcb4bfbad860/index.m3u8?s=vVJarCmKp5OxfHWz7TYusA&e=2097796552&scheme=https
+https://bl.rutube.ru/livestream/ca70d39eba2e8771358bbcb4bfbad860/index.m3u8?s=vhawCIUgRzTLOk65GjC0sQ&e=2097839195&scheme=https
 #EXTINF:-1 tvg-id="rtv.d0c0d69362edfbe706cb82d973439bb5" tvg-name="Россия К" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.d0c0d69362edfbe706cb82d973439bb5.png",Россия К
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=np5YzcOvvmZP7px0bakBrQ&e=2097796553&scheme=https
+https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=ueGp7GNldDr4f35uHVm96g&e=2097839195&scheme=https
 #EXTINF:-1 tvg-id="rtv.9f87a9a0cecbe773be6fddcbd93585ac" tvg-name="Пятница HD" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.9f87a9a0cecbe773be6fddcbd93585ac.png",Пятница HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=AsXiRsg8tUkL6qghVcAP4w&e=2097796553&scheme=https
+https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=RslJMyg3-rFT36yYbokYTg&e=2097839196&scheme=https
 #EXTINF:-1 tvg-id="rtv.32dc45cf878497abe1c9695e228f039b" tvg-name="СТС Love" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.32dc45cf878497abe1c9695e228f039b.png",СТС Love
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=K5pd4bm4mSZj76sp7JaNXg&e=2097796554&scheme=https
+https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=6lBXbW-bRqU2Avu2pe4m2A&e=2097839196&scheme=https
 #EXTINF:-1 tvg-id="rtv.7bf12d9c050f9a7ef3728db5730432ae" tvg-name="ТВ3 HD" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.7bf12d9c050f9a7ef3728db5730432ae.png",ТВ3 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=Fq3mcNhtLsfByuEhtNhzYg&e=2097796555&scheme=https
+https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=fxlOrzhB8ojlghgekuP9FA&e=2097839197&scheme=https
 #EXTINF:-1 tvg-id="rtv.392b4686b770bae2da6bf5ac4574add5" tvg-name="2x2" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.392b4686b770bae2da6bf5ac4574add5.png",2x2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=6Nhusd54P-_qyYYMlJG5cg&e=2097796557&scheme=https
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=Ss1DJChysh8J6PU-xuLTyA&e=2097839198&scheme=https
 #EXTINF:-1 tvg-id="rtv.310744c10a5809da38aa445c952976da" tvg-name="Суббота!" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.310744c10a5809da38aa445c952976da.png",Суббота!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=7Zu04v33W7Ho9e7DxmXnRQ&e=2097796558&scheme=https
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=ZCftHEPh214vOTsuFDBQcQ&e=2097839199&scheme=https
 #EXTINF:-1 tvg-id="rtv.5c9327074e25ca86f3111d4085cbbb65" tvg-name="Ю" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.5c9327074e25ca86f3111d4085cbbb65.png",Ю
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=PJw-KOf6bZ5k2QN4ngv58w&e=2097796559&scheme=https
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=N84K8_s1p585hq4etT_s5Q&e=2097839200&scheme=https
 #EXTINF:-1 tvg-id="rtv.5bbff90167d1b1d88fda92376ec7a651" tvg-name="Че" group-title="Rutube" tvg-logo="https://abc.doas.top/picons/che.png",Че
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=3w6h8wdrl817l96PR2j8kA&e=2097796559&scheme=https
+https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=SfXklN9lH-p7MVJ5mxw_-Q&e=2097839200&scheme=https
 #EXTINF:-1 tvg-id="rtv.f785d738a845cc80658e887843a18ed9" tvg-name="CGTN Русский" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.f785d738a845cc80658e887843a18ed9.png",CGTN Русский
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/f785d738a845cc80658e887843a18ed9/index.m3u8?s=CbIA46HYVc90o5dweiPp4g&e=2097796560&scheme=https
+https://bl.rutube.ru/livestream/f785d738a845cc80658e887843a18ed9/index.m3u8?s=JYOsk10TAXh178HyLC6zdA&e=2097839201&scheme=https
 #EXTINF:-1 tvg-id="rtv.cf958b6c9ae4504be5fc2c1de358a017" tvg-name="Нано ТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.cf958b6c9ae4504be5fc2c1de358a017.png",Нано ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=mDW_ouG4wS1C_TaIlVCQOQ&e=2097796561&scheme=https
+https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=P2w_DV6TicLT4l_83oFa3A&e=2097839201&scheme=https
 #EXTINF:-1 tvg-id="rtv.495ab964b755baa2c9fc7481a2e40f7d" tvg-name="Большая азия" group-title="Rutube" tvg-logo="https://abc.doas.top/picons/bolshaya-azia.png",Большая азия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=fD6gB_PVcf-YRPKD-Y9Snw&e=2097796561&scheme=https
+https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=2lh8UmoDReGRYsxOf0M4Sg&e=2097839202&scheme=https
 #EXTINF:-1 tvg-id="rtv.988ec7330fa38c8a1e5980ba7d02dbbe" tvg-name="Вдох" group-title="Rutube",Вдох
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/988ec7330fa38c8a1e5980ba7d02dbbe/index.m3u8?s=RSvklFnz8YmJHb-SUTvijQ&e=2097796562&scheme=https
+https://bl.rutube.ru/livestream/988ec7330fa38c8a1e5980ba7d02dbbe/index.m3u8?s=CKL4-msSeP3kRjBZKSo-BQ&e=2097839202&scheme=https
 #EXTINF:-1 tvg-id="rtv.1da5d92af8c55b16241f1eb12a27f00c" tvg-name="Охотник и рыболов" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.1da5d92af8c55b16241f1eb12a27f00c.png",Охотник и рыболов
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=ozyuw3zhZnZhEXJLePhcUg&e=2097796563&scheme=https
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=Ny6GUtW9YCLJG4N83cLSQg&e=2097839203&scheme=https
 #EXTINF:-1 tvg-id="rtv.eddcc86d1dee0b5def546ea388eb38ea" tvg-name="Документалки и шоу" group-title="Rutube",Документалки и шоу
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=pHzzbFPauLSwtLOO62cFWw&e=2097796564&scheme=https
+https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=Fe-QOUJBzsot0ECRKrQElg&e=2097839203&scheme=https
 #EXTINF:-1 tvg-id="rtv.4004c8f6817b9ae1bd0d418905ae2b02" tvg-name="Animal Planet" group-title="Rutube" tvg-logo="https://abc.doas.top/picons/animal-planet-eu.png",Animal Planet
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=3XJikQGG0whc4xMnsvbx0Q&e=2097796564&scheme=https
+https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=MhIGPR-VaTnbYuH7v6R0MQ&e=2097839204&scheme=https
 #EXTINF:-1 tvg-id="rtv.6422d62f7e1f87bc3aec45b462cd89ea" tvg-name="Discovery Channel" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.6422d62f7e1f87bc3aec45b462cd89ea.png",Discovery Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=zTXB-2XwTge7UA3htotmFA&e=2097796565&scheme=https
+https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=KsM9DcZth5_44Jy6rvm2ww&e=2097839204&scheme=https
 #EXTINF:-1 tvg-id="rtv.4196566bc9c3b7b854074ad1a9a2db36" tvg-name="Travel Channel HD" group-title="Rutube" tvg-logo="https://abc.doas.top/picons/travel-channel.png",Travel Channel HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/4196566bc9c3b7b854074ad1a9a2db36/index.m3u8?s=2VkkHFyoxYEJj-oH1JDaiQ&e=2097796565&scheme=https
+https://bl.rutube.ru/livestream/4196566bc9c3b7b854074ad1a9a2db36/index.m3u8?s=RKPfCS4TkKwg66gq29NLTg&e=2097839205&scheme=https
 #EXTINF:-1 tvg-id="rtv.a91d58870b9a0d23b2309d020ac4b354" tvg-name="Investigation Discovery" group-title="Rutube",Investigation Discovery
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=O_qk4xEmOI-TDABXIQv0Tw&e=2097796567&scheme=https
+https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=AmEASU95RLDK9Z_97ZLkPQ&e=2097839205&scheme=https
 #EXTINF:-1 tvg-id="rtv.2619fc295c16585ef018041d88f14db0" tvg-name="National Geographic" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.2619fc295c16585ef018041d88f14db0.png",National Geographic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=XOe40xfpLg9ivTU7QO5FPA&e=2097796568&scheme=https
+https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=GMpxLI2kepbovDWXp8ADLg&e=2097839206&scheme=https
 #EXTINF:-1 tvg-id="rtv.7c3d1a4cc0b4dff1176aa2dbb0b90000" tvg-name="TLC" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.7c3d1a4cc0b4dff1176aa2dbb0b90000.png",TLC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=0PEdkjmkNzDcXU4yjSsURQ&e=2097796568&scheme=https
+https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=0j1I6ix_MA2JlaOM_tFgUw&e=2097839206&scheme=https
 #EXTINF:-1 tvg-id="rtv.0ec51e679d76f100fc9143dca1e8a197" tvg-name="Первый библиотечный" group-title="Rutube",Первый библиотечный
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/0ec51e679d76f100fc9143dca1e8a197/index.m3u8?s=WFNq0Ibph3fxOhNJtX_nZg&e=2097796569&scheme=https
+https://bl.rutube.ru/livestream/0ec51e679d76f100fc9143dca1e8a197/index.m3u8?s=l-37sSpCaDHsy1LVs2T1hw&e=2097839207&scheme=https
 #EXTINF:-1 tvg-id="rtv.406973c72e9d0449feef05ef7811ad01" tvg-name="Загородный International" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.406973c72e9d0449feef05ef7811ad01.png",Загородный International
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=iq2za0rLz67iV-HNQ4sHbw&e=2097796570&scheme=https
+https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=DHiGr6Ej4L__W9WL0S0TTQ&e=2097839207&scheme=https
 #EXTINF:-1 tvg-id="rtv.a11c890a0ec0730ad33bdaaf2d244e1a" tvg-name="Тайна" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.a11c890a0ec0730ad33bdaaf2d244e1a.png",Тайна
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=XFrZ2A5W79C6yXoA_H2Dyg&e=2097796572&scheme=https
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=JhPHAnjM0BXhY4w3WnQNsA&e=2097839208&scheme=https
 #EXTINF:-1 tvg-id="rtv.4965b7b928c4a143d708ab424be01d37" tvg-name="Киножелезо" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.4965b7b928c4a143d708ab424be01d37.png",Киножелезо
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=HRYfROBFhOOmOroKq_LLDA&e=2097796573&scheme=https
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=JdFyKZYcGXu6Bmv9zGH3gQ&e=2097839209&scheme=https
 #EXTINF:-1 tvg-id="rtv.3b7d1499da9396462bfd17282d758d30" tvg-name="Кинолаффка" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.3b7d1499da9396462bfd17282d758d30.png",Кинолаффка
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=HQv3hc9TUtKI8uHNtb-LZQ&e=2097796575&scheme=https
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=ffhly0Xw_5NR0Vkwb-ywHQ&e=2097839210&scheme=https
 #EXTINF:-1 tvg-id="rtv.09e51eefa939595a4ac67182c6fb3e4e" tvg-name="Кино и Жизнь" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.09e51eefa939595a4ac67182c6fb3e4e.png",Кино и Жизнь
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=vKFIMdIGepu5xZOhb8A-Pg&e=2097796577&scheme=https
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=V4V_YB5RPevAVepkgVkAfQ&e=2097839210&scheme=https
 #EXTINF:-1 tvg-id="rtv.bcf8e82a331067e567f765d65ed52b21" tvg-name="Fox" group-title="Rutube" tvg-logo="https://abc.doas.top/picons/fox.png",Fox
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=sN6BibxoXU3SaDm57RnIwQ&e=2097796578&scheme=https
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=lOM-4fl9u-64y1CdVZZDjQ&e=2097839211&scheme=https
 #EXTINF:-1 tvg-id="rtv.f27b804a6f805cb66ff83d4930bd17ff" tvg-name="Fox Life" group-title="Rutube" tvg-logo="https://abc.doas.top/picons/foxlife.png",Fox Life
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=B6RT67zrn2ztasxS95pOWQ&e=2097796579&scheme=https
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=5xPvy46u0joXuhbNylMX8A&e=2097839212&scheme=https
 #EXTINF:-1 tvg-id="rtv.73cbe695b3c624629c2ff056e38ead75" tvg-name="Мелодрамы" group-title="Rutube",Мелодрамы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=Ia6G9vZ-oWayMW0abe-7vA&e=2097796581&scheme=https
+https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=Ylq8gJlt4WDodDUMW-rEfQ&e=2097839212&scheme=https
 #EXTINF:-1 tvg-id="rtv.5e3edd063411550ed6b67a8c0d7c96ea" tvg-name="Дорамы" group-title="Rutube",Дорамы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=YDh65cpLkbZVjjEiUx3Yhw&e=2097796582&scheme=https
+https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=gWbShXs6sILjz5KPunQiYg&e=2097839213&scheme=https
 #EXTINF:-1 tvg-id="rtv.40fce8bc38735c864c0369228a72e59b" tvg-name="Фэнтези фильмы" group-title="Rutube",Фэнтези фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=AdpbG7eP-j1gAT9EqlcFJQ&e=2097796584&scheme=https
+https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=FxfjEBMc2ie8VRTU6VHxXQ&e=2097839213&scheme=https
 #EXTINF:-1 tvg-id="rtv.f7c1387e288223779b2b53937843233a" tvg-name="Триллеры фильмы" group-title="Rutube",Триллеры фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/f7c1387e288223779b2b53937843233a/index.m3u8?s=34xucszufeK833B-1_bdsQ&e=2097796585&scheme=https
+https://bl.rutube.ru/livestream/f7c1387e288223779b2b53937843233a/index.m3u8?s=qiAbNSN_gxLubDKXxHFDdg&e=2097839214&scheme=https
 #EXTINF:-1 tvg-id="rtv.1e74326173960505fb60f107e132fe6f" tvg-name="Ужасы фильмы" group-title="Rutube",Ужасы фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/1e74326173960505fb60f107e132fe6f/index.m3u8?s=N-OBusQggxIcp8DqQ69gdQ&e=2097796586&scheme=https
+https://bl.rutube.ru/livestream/1e74326173960505fb60f107e132fe6f/index.m3u8?s=5qaq8TMV9dYHwN8qk2Ik4A&e=2097839214&scheme=https
 #EXTINF:-1 tvg-id="rtv.87d8eb5aac1c9edae08717331f2adf3a" tvg-name="Криминальные фильмы" group-title="Rutube",Криминальные фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=ggOtTb97NOr9Kr9xwyLvgg&e=2097796587&scheme=https
+https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=tnvmseJwolvzQ8i8QbYmOg&e=2097839215&scheme=https
 #EXTINF:-1 tvg-id="rtv.54de765aeea96a73d23a24b4e2cab07d" tvg-name="Фантастические фильмы" group-title="Rutube",Фантастические фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=1_nBfVFs8ZZlIJgItxMLgQ&e=2097796588&scheme=https
+https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=pexotJIb0wSLy86MEHLKfA&e=2097839215&scheme=https
 #EXTINF:-1 tvg-id="rtv.1786622e52a6864eb3fd66b83733fef5" tvg-name="Экшн фильмы" group-title="Rutube",Экшн фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=glOCuAht5og6-_scVVVBLA&e=2097796589&scheme=https
+https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=nunIlqO3hUY5glYkTOSO9w&e=2097839216&scheme=https
 #EXTINF:-1 tvg-id="rtv.7758ac4d77fac95e187144ee2c8b368d" tvg-name="Комедийные фильмы" group-title="Rutube",Комедийные фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=kxi_aTA-ncZlpmLvx2pv2Q&e=2097796590&scheme=https
+https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=91nxzTZWkySI8CIzuQTNZA&e=2097839216&scheme=https
 #EXTINF:-1 tvg-id="rtv.202d41c36b5ed9245216f5288be3a235" tvg-name="Приключенческие фильмы" group-title="Rutube",Приключенческие фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=90cnoD7t1cYj1Aq_E4-RkQ&e=2097796591&scheme=https
+https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=onxVXh_x1t6WWdBBETRGIw&e=2097839217&scheme=https
 #EXTINF:-1 tvg-id="rtv.8b077d20877c0cd70b5bc4a090b9f37e" tvg-name="Индийские фильмы" group-title="Rutube",Индийские фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=E4bUt6l8kHJtn0LNpXhiaw&e=2097796591&scheme=https
+https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=wGkI7Pl1kLSknDOjwbl9Ww&e=2097839217&scheme=https
 #EXTINF:-1 tvg-id="rtv.2814e12b4ef6c528967736441c2e2803" tvg-name="Турецкие фильмы" group-title="Rutube",Турецкие фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=UkjPzSl-Bb5OWJbfPvEM0A&e=2097796592&scheme=https
+https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=v_2hQzbydKN9E9n6eJl7eQ&e=2097839218&scheme=https
 #EXTINF:-1 tvg-id="rtv.4d06d4d152d087f3792a5b15dc729562" tvg-name="Латиноамериканские фильмы" group-title="Rutube",Латиноамериканские фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/4d06d4d152d087f3792a5b15dc729562/index.m3u8?s=BKHYKI4Ca1EPT8FggG4lhQ&e=2097796593&scheme=https
+https://bl.rutube.ru/livestream/4d06d4d152d087f3792a5b15dc729562/index.m3u8?s=OWc-KZI3bj6UqBNCeag3ug&e=2097839218&scheme=https
 #EXTINF:-1 tvg-id="rtv.e05401be60a9cc719fa7075b6e77b86d" tvg-name="Детективы каждый день" group-title="Rutube",Детективы каждый день
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=teXqR5rmZnh1cgbnZM7Vdg&e=2097796593&scheme=https
+https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=2zXW5HnoA-vKFGpOPG8y1Q&e=2097839219&scheme=https
 #EXTINF:-1 tvg-id="rtv.300560a65014ec501a25b1f79df9ad90" tvg-name="Фильмач" group-title="Rutube",Фильмач
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=gIPzqtLibpkx-E-nGBmmWQ&e=2097796594&scheme=https
+https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=aaHlsH60x_v8Cc5wQ_LrEQ&e=2097839219&scheme=https
 #EXTINF:-1 tvg-id="rtv.74bb437ef478a52f42198c50d4241dc7" tvg-name="Apple TV+Action Time" group-title="Rutube",Apple TV+Action Time
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/74bb437ef478a52f42198c50d4241dc7/index.m3u8?s=o2F6GcFyfNERkxqwxA64kg&e=2097796595&scheme=https
+https://bl.rutube.ru/livestream/74bb437ef478a52f42198c50d4241dc7/index.m3u8?s=LOF8lR6hPGE8srdMozAuNA&e=2097839220&scheme=https
 #EXTINF:-1 tvg-id="rtv.680dfe110840cf882437082b948578d6" tvg-name="Драматические фильмы" group-title="Rutube",Драматические фильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=Z0TendlBMXwOmkMMNF1bkg&e=2097796595&scheme=https
+https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=ExGvPgqx8h-daNNry-9phw&e=2097839221&scheme=https
 #EXTINF:-1 tvg-id="rtv.21f3993ed8291b70208aa06c982c731f" tvg-name="Epic Media Love" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.21f3993ed8291b70208aa06c982c731f.png",Epic Media Love
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=hfF99ENB7iXCNTZZ-iiSUQ&e=2097796596&scheme=https
+https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=UfKWK7N_9f6nkSIEoY2OiA&e=2097839221&scheme=https
 #EXTINF:-1 tvg-id="rtv.0ed0696149c131d3a7349372d730d4e6" tvg-name="Epic Media Plus" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.0ed0696149c131d3a7349372d730d4e6.png",Epic Media Plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=Bp8-VHcWwvx6mU4kU6ueUw&e=2097796597&scheme=https
+https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=hykjm33rdqKZMR2c5s8Iig&e=2097839221&scheme=https
 #EXTINF:-1 tvg-id="rtv.99f8f1d827641b766de62fe9023642fa" tvg-name="Amazon Prime Video mans' club" group-title="Rutube",Amazon Prime Video mans' club
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=gWHl1ITkwVKttTZub14iWw&e=2097796598&scheme=https
+https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=vCwX9OYEHtyvocONZ0QxAA&e=2097839222&scheme=https
 #EXTINF:-1 tvg-id="rtv.dcd36c7833f9431e6e6c902515c6c3ac" tvg-name="Звездные войны" group-title="Rutube",Звездные войны
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=lgtXADMcRb2-uj5Fvj6CTA&e=2097796599&scheme=https
+https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=GLdQbX19A9ywEo9AyzWtfg&e=2097839222&scheme=https
 #EXTINF:-1 tvg-id="rtv.f6a3656e5ef574982994ddf2e5003341" tvg-name="Гарри Поттер" group-title="Rutube",Гарри Поттер
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=vmB6wSQ_T3BHDnwnm3axbg&e=2097796599&scheme=https
+https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=6oyHZXioOXPaoc2df7x5iw&e=2097839223&scheme=https
 #EXTINF:-1 tvg-id="rtv.6f99d2a36810a41acc8f66af25441ae3" tvg-name="Властелин колец" group-title="Rutube",Властелин колец
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=VntXThM65L3cnsN2RHCHfw&e=2097796600&scheme=https
+https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=06SVz_aQ2v4ltAAEamFFZg&e=2097839223&scheme=https
 #EXTINF:-1 tvg-id="rtv.3abeb7577fd38ac4b8130bb8e03418f2" tvg-name="Marvel" group-title="Rutube",Marvel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=ZclsFG086YxymIRQyDimXQ&e=2097796601&scheme=https
+https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=ocwEkRjAQBsnW7SNMUuItQ&e=2097839223&scheme=https
 #EXTINF:-1 tvg-id="rtv.31cd70d4054fbbde3b169d9a6972515c" tvg-name="Вселенная DC" group-title="Rutube",Вселенная DC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=G9zvalZmw6dKSmSXyikabA&e=2097796601&scheme=https
+https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=pGsJq-s0cw0iY23wxsGprQ&e=2097839224&scheme=https
 #EXTINF:-1 tvg-id="rtv.e08e513c4e33f52fce3a975b5cb6932c" tvg-name="Твой кинотеатр" group-title="Rutube",Твой кинотеатр
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=K5jXb5MZVAewPuOr5WqbVQ&e=2097796602&scheme=https
+https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=0YyRzz3IyBm4BzDh6qz2sA&e=2097839224&scheme=https
 #EXTINF:-1 tvg-id="rtv.ee6a3d5ba98066c2aaace3c428a3170c" tvg-name="World Fashion Channel" group-title="Rutube" tvg-logo="https://abc.doas.top/picons/world-fashion-channel.png",World Fashion Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/ee6a3d5ba98066c2aaace3c428a3170c/index.m3u8?s=La2mLqztqCghoFAx8bmkag&e=2097796603&scheme=https
+https://bl.rutube.ru/livestream/ee6a3d5ba98066c2aaace3c428a3170c/index.m3u8?s=eVAZN5KVJoUvp3ZTsHZAig&e=2097839225&scheme=https
 #EXTINF:-1 tvg-id="rtv.2d7fa51716500fba52586d594201777f" tvg-name="HHQ" group-title="Rutube",HHQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=iUL_sGT2EiwO-ErAgEW3cA&e=2097796604&scheme=https
+https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=FnvbvJSy2__2WQjFBkJKqg&e=2097839225&scheme=https
 #EXTINF:-1 tvg-id="rtv.55fec7f2c11f4decc66568fca39f26b2" tvg-name="Буряад ТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.55fec7f2c11f4decc66568fca39f26b2.png",Буряад ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=eVZzEPnIorji68tW2RYLFg&e=2097796604&scheme=https
+https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=N_y97zOXfVpN-D0fiySK5g&e=2097839226&scheme=https
 #EXTINF:-1 tvg-id="rtv.39c5bfe012402990e6402eded8bdc761" tvg-name="ОТС HD" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.39c5bfe012402990e6402eded8bdc761.png",ОТС HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/39c5bfe012402990e6402eded8bdc761/index.m3u8?s=MA1snbMWsUJ7ak95792MUQ&e=2097796605&scheme=https
+https://bl.rutube.ru/livestream/39c5bfe012402990e6402eded8bdc761/index.m3u8?s=EDWQGXExFRK6KcIUEmCPnA&e=2097839226&scheme=https
 #EXTINF:-1 tvg-id="rtv.46c03b7f1a7255326900f4a60a9b44e0" tvg-name="Союзный" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.46c03b7f1a7255326900f4a60a9b44e0.png",Союзный
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=PBym4zqV9nFbx8189nwFAw&e=2097796608&scheme=https
+https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=hNyd4NwJslpG5de2x_lHzQ&e=2097839227&scheme=https
 #EXTINF:-1 tvg-id="rtv.7748a2530116682fa185a156ce1d09a3" tvg-name="Новый век" group-title="Rutube",Новый век
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/7748a2530116682fa185a156ce1d09a3/index.m3u8?s=Xxyfg5Q7gTl2msu_ozR2Kw&e=2097796609&scheme=https
+https://bl.rutube.ru/livestream/7748a2530116682fa185a156ce1d09a3/index.m3u8?s=Jm-IEP7kaqIRirbHNGZOgQ&e=2097839227&scheme=https
 #EXTINF:-1 tvg-id="rtv.ed40abd9d832e9f91ea0e0b0fde36e44" tvg-name="Алмазный край" group-title="Rutube" tvg-logo="https://abc.doas.top/picons/almazny-kray.png",Алмазный край
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/ed40abd9d832e9f91ea0e0b0fde36e44/index.m3u8?s=BoLiuNrqaQYuPuTyvJjOug&e=2097796610&scheme=https
+https://bl.rutube.ru/livestream/ed40abd9d832e9f91ea0e0b0fde36e44/index.m3u8?s=qkG0UWxl3fSpRhCBsleDFw&e=2097839228&scheme=https
 #EXTINF:-1 tvg-id="rtv.99d4597cea881a27cf7dd6e65a74dade" tvg-name="Плюс минус 16" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.99d4597cea881a27cf7dd6e65a74dade.png",Плюс минус 16
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/99d4597cea881a27cf7dd6e65a74dade/index.m3u8?s=5mNI7hJny654rnybDELYZg&e=2097796611&scheme=https
+https://bl.rutube.ru/livestream/99d4597cea881a27cf7dd6e65a74dade/index.m3u8?s=WPZyBMU6JZnlKj4KksEZUw&e=2097839228&scheme=https
 #EXTINF:-1 tvg-id="rtv.813dc0c5a944559e7e52b840d09a84f6" tvg-name="Сургут 86 FHD" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.813dc0c5a944559e7e52b840d09a84f6.png",Сургут 86 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/813dc0c5a944559e7e52b840d09a84f6/index.m3u8?s=xTTdHv9yYg_iqNlo-HOeSw&e=2097796612&scheme=https
+https://bl.rutube.ru/livestream/813dc0c5a944559e7e52b840d09a84f6/index.m3u8?s=zbdHw3D1v3rBu5zcRHw5EQ&e=2097839228&scheme=https
 #EXTINF:-1 tvg-id="rtv.7a35d5186515db85144d86900ebe1daf" tvg-name="Сургут 1 FHD" group-title="Rutube",Сургут 1 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/7a35d5186515db85144d86900ebe1daf/index.m3u8?s=HRVF0qqKEK1_cqfKOMKkEA&e=2097796612&scheme=https
+https://bl.rutube.ru/livestream/7a35d5186515db85144d86900ebe1daf/index.m3u8?s=MFS16KZi9lwPIeqDNnbDkw&e=2097839229&scheme=https
 #EXTINF:-1 tvg-id="rtv.f79ff24ad16cf5f5eb52994647596d13" tvg-name="Барс" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.f79ff24ad16cf5f5eb52994647596d13.png",Барс
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=pE6gp2d-iiddPIUjfeOB4A&e=2097796614&scheme=https
+https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=-nPEUdd4wA4VvduVa1_1hg&e=2097839229&scheme=https
 #EXTINF:-1 tvg-id="rtv.f6160b4e48cb32b4d5438c66c83b69dc" tvg-name="ЮУРГУ-ТВ" group-title="Rutube",ЮУРГУ-ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=o40eZiWJOSOVr_bBbHVWuQ&e=2097796614&scheme=https
+https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=Xra6gljvbsCnU7ENSfobEQ&e=2097839230&scheme=https
 #EXTINF:-1 tvg-id="rtv.360eabf2bf139f0a97b971c4b92d09b6" tvg-name="Югра" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.360eabf2bf139f0a97b971c4b92d09b6.png",Югра
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/360eabf2bf139f0a97b971c4b92d09b6/index.m3u8?s=4drasW9Db3APX_9Vwxf4Zg&e=2097796618&scheme=https
+https://bl.rutube.ru/livestream/360eabf2bf139f0a97b971c4b92d09b6/index.m3u8?s=BVd5ZgokIB8l_y1o0thDzg&e=2097839230&scheme=https
 #EXTINF:-1 tvg-id="rtv.cf71a03fba2c98f47a539e0e39b9d333" tvg-name="Крым 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.cf71a03fba2c98f47a539e0e39b9d333.png",Крым 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/cf71a03fba2c98f47a539e0e39b9d333/index.m3u8?s=sHDVKAUO2wPOb1npXClN-Q&e=2097796619&scheme=https
+https://bl.rutube.ru/livestream/cf71a03fba2c98f47a539e0e39b9d333/index.m3u8?s=DYPyCQySj99Fr9D9lgPkhg&e=2097839231&scheme=https
 #EXTINF:-1 tvg-id="rtv.23afd7debed1cfc7a8efa0827c24d836" tvg-name="Липецкое время" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.23afd7debed1cfc7a8efa0827c24d836.png",Липецкое время
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=sDaZ9ULYfRPO-haumLrl6Q&e=2097796620&scheme=https
+https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=199_zS6DAFRUrHx1cCQggw&e=2097839232&scheme=https
 #EXTINF:-1 tvg-id="rtv.59e0373a9aa587e06aeaf9009f86ded1" tvg-name="Первоуральск ТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.59e0373a9aa587e06aeaf9009f86ded1.png",Первоуральск ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=7FeIXQkRAJl-UvY4n6iM-w&e=2097796621&scheme=https
+https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=1Uk-E-onzBQ5ItF9Rfsb6A&e=2097839232&scheme=https
 #EXTINF:-1 tvg-id="rtv.dd022de9cc6c8af89409513fa0a6117a" tvg-name="Лен ТВ 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.dd022de9cc6c8af89409513fa0a6117a.png",Лен ТВ 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=VrDrQWMrjPsyK3yWF46Srg&e=2097796622&scheme=https
+https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=mi37-AujEkkYvU585PqQsg&e=2097839233&scheme=https
 #EXTINF:-1 tvg-id="rtv.c6f66b644424c117f41e48062719ceed" tvg-name="4 канал (Екатеринбург)" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.c6f66b644424c117f41e48062719ceed.png",4 канал (Екатеринбург)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=yU3aRIthOJvYsPJctSPzwQ&e=2097796622&scheme=https
+https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=g6My3J-EoLPmtAMN-R7guA&e=2097839233&scheme=https
 #EXTINF:-1 tvg-id="rtv.fcafa0d358df671e4f7c61ca54c79bea" tvg-name="РГВК Дагестан" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.fcafa0d358df671e4f7c61ca54c79bea.png",РГВК Дагестан
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/fcafa0d358df671e4f7c61ca54c79bea/index.m3u8?s=6nC5CtqfPrhqjdnUpJF-Ag&e=2097796623&scheme=https
+https://bl.rutube.ru/livestream/fcafa0d358df671e4f7c61ca54c79bea/index.m3u8?s=RQUMm21JG9sS66BaBhHblA&e=2097839234&scheme=https
 #EXTINF:-1 tvg-id="rtv.75957f55ed1e9b4e0ec00f8dd9594fcc" tvg-name="РБК" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.75957f55ed1e9b4e0ec00f8dd9594fcc.png",РБК
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/75957f55ed1e9b4e0ec00f8dd9594fcc/index.m3u8?s=9mR5tUzeH-32jPjLzZlpKA&e=2097796624&scheme=https
+https://bl.rutube.ru/livestream/75957f55ed1e9b4e0ec00f8dd9594fcc/index.m3u8?s=-4cBk2hsJMMSuJERqPO8jg&e=2097839234&scheme=https
 #EXTINF:-1 tvg-id="rtv.a969ca8279415378bc8abd345fcfded9" tvg-name="Таврия" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.a969ca8279415378bc8abd345fcfded9.png",Таврия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/a969ca8279415378bc8abd345fcfded9/index.m3u8?s=8fEL14pBftl-dK7wUfsC6A&e=2097796625&scheme=https
+https://bl.rutube.ru/livestream/a969ca8279415378bc8abd345fcfded9/index.m3u8?s=Q4lU39-9nhQf53OHkNDsUg&e=2097839234&scheme=https
 #EXTINF:-1 tvg-id="rtv.aff0a2b356d2e1eef55bdb868be4dcc3" tvg-name="41 Регион" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.aff0a2b356d2e1eef55bdb868be4dcc3.png",41 Регион
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/aff0a2b356d2e1eef55bdb868be4dcc3/index.m3u8?s=OrDQSgPkgB2OpI2pyImkpw&e=2097796626&scheme=https
+https://bl.rutube.ru/livestream/aff0a2b356d2e1eef55bdb868be4dcc3/index.m3u8?s=R5O5x3ZFn9xf9LjAs_RJYQ&e=2097839235&scheme=https
 #EXTINF:-1 tvg-id="rtv.5a88a8d75565c5cdebeb11d87bfc61e9" tvg-name="Вся Уфа" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.5a88a8d75565c5cdebeb11d87bfc61e9.png",Вся Уфа
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=7yD2BKxNMnn3x10IKZhgNg&e=2097796627&scheme=https
+https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=6yt1bHryEa3gweON7lO_Ag&e=2097839235&scheme=https
 #EXTINF:-1 tvg-id="rtv.ee431650738a594119c3516ceda72775" tvg-name="Мы" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.ee431650738a594119c3516ceda72775.png",Мы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=ONjaKgo3ZfiY5qShXjw3hA&e=2097796627&scheme=https
+https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=DuwRL7shPm4NqE1irA_uFw&e=2097839236&scheme=https
 #EXTINF:-1 tvg-id="rtv.37d722b7752cd193a3f94d71cc9d60f5" tvg-name="Ника ТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.37d722b7752cd193a3f94d71cc9d60f5.png",Ника ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=6XgGN1Q4Fc7nVbNa5JX-Bg&e=2097796629&scheme=https
+https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=tI6AejQGgC3neoIwo4hTng&e=2097839236&scheme=https
 #EXTINF:-1 tvg-id="rtv.5fa486bf465c8735fff9f41b372610cc" tvg-name="Среда" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.5fa486bf465c8735fff9f41b372610cc.png",Среда
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=P5Ft840IY9IJTVxQuFdAMQ&e=2097796630&scheme=https
+https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=xew2I0zTzxvLu0zSX1lITg&e=2097839237&scheme=https
 #EXTINF:-1 tvg-id="rtv.673b559e08f8b99d65a4e8fbbceb911b" tvg-name="UTV" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.673b559e08f8b99d65a4e8fbbceb911b.png",UTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=f56a38Dx0ZT1lfYnN1fwAQ&e=2097796630&scheme=https
+https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=dQHX-6_gdjCK10Km6FWIaw&e=2097839238&scheme=https
 #EXTINF:-1 tvg-id="rtv.5ab908fccfac5bb43ef2b1e4182256b0" tvg-name="Звезда" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.5ab908fccfac5bb43ef2b1e4182256b0.png",Звезда
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=XvG9---c7YdGT1myi6APyw&e=2097796631&scheme=https
+https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=6J8-KGE2eOzP2x7WKTiCkg&e=2097839238&scheme=https
 #EXTINF:-1 tvg-id="rtv.dce1080977de5e89dcbd1dd24d014b4e" tvg-name="Сангат" group-title="Rutube",Сангат
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=Xtzb4C9zvYHgex-ydTWGyA&e=2097796632&scheme=https
+https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=JfgIH5tOpF5roiyz5I0kxg&e=2097839239&scheme=https
 #EXTINF:-1 tvg-id="rtv.bed2dcda74004e4e9a61966d2848c027" tvg-name="Волга" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.bed2dcda74004e4e9a61966d2848c027.png",Волга
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/bed2dcda74004e4e9a61966d2848c027/index.m3u8?s=WR2uSaWLFRkvb_wSKsLw9w&e=2097796634&scheme=https
+https://bl.rutube.ru/livestream/bed2dcda74004e4e9a61966d2848c027/index.m3u8?s=rFMlNnudm5eFLGb9ILXtzA&e=2097839239&scheme=https
 #EXTINF:-1 tvg-id="rtv.067561b5754d0b7844762fa92939716b" tvg-name="ЛТВ (Люберцы)" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.067561b5754d0b7844762fa92939716b.png",ЛТВ (Люберцы)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=vMcBiwbIRL6TP2FHHpIS9g&e=2097796635&scheme=https
+https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=gJLaEsncU9NhHIKLBK0T4w&e=2097839240&scheme=https
 #EXTINF:-1 tvg-id="rtv.bbf23277dbd0dd0e6a623526d4c3f8c9" tvg-name="Канал 78" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.bbf23277dbd0dd0e6a623526d4c3f8c9.png",Канал 78
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=CcUvB3-bdS1AP6IkdI963A&e=2097796636&scheme=https
+https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=tcK3TWd1XDBb58_0g0p22g&e=2097839240&scheme=https
 #EXTINF:-1 tvg-id="rtv.e30732c0045af997cb7312822534522f" tvg-name="Волга 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.e30732c0045af997cb7312822534522f.png",Волга 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e30732c0045af997cb7312822534522f/index.m3u8?s=EV60_DznB4zqDWTmVhaN3Q&e=2097796636&scheme=https
+https://bl.rutube.ru/livestream/e30732c0045af997cb7312822534522f/index.m3u8?s=o3oHVJI4gkZUOvxseLNvbQ&e=2097839243&scheme=https
 #EXTINF:-1 tvg-id="rtv.cf7e6ad2c24ce743b5b60478c176037b" tvg-name="Башкортостан 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.cf7e6ad2c24ce743b5b60478c176037b.png",Башкортостан 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/cf7e6ad2c24ce743b5b60478c176037b/index.m3u8?s=amaj7oMga9Wp1PVTndaAQw&e=2097796637&scheme=https
+https://bl.rutube.ru/livestream/cf7e6ad2c24ce743b5b60478c176037b/index.m3u8?s=jamLdM_BH5U01aCik0d5ig&e=2097839243&scheme=https
 #EXTINF:-1 tvg-id="rtv.7c5ae60686a94e04691f6917e1dec066" tvg-name="Абакан 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.7c5ae60686a94e04691f6917e1dec066.png",Абакан 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=R3b2jh7Mz91Tp-PSgBaIBQ&e=2097796638&scheme=https
+https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=ejOr3QexrXhVupUXBiXpCQ&e=2097839244&scheme=https
 #EXTINF:-1 tvg-id="rtv.e07fffc5eb21f98a5ade09e825d7095a" tvg-name="Саратов 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.e07fffc5eb21f98a5ade09e825d7095a.png",Саратов 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e07fffc5eb21f98a5ade09e825d7095a/index.m3u8?s=RRxeC6-HgF2dXd5RKxdzwg&e=2097796640&scheme=https
+https://bl.rutube.ru/livestream/e07fffc5eb21f98a5ade09e825d7095a/index.m3u8?s=6SL2gxWMQI_gxMw1sJxM0w&e=2097839244&scheme=https
 #EXTINF:-1 tvg-id="rtv.b04fc212802bbf7ec94768c029e54aa9" tvg-name="Липецк 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.b04fc212802bbf7ec94768c029e54aa9.png",Липецк 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=nRrV8XrNrcfklyCoeB7eMw&e=2097796641&scheme=https
+https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=Rv5Rt5kcoAwFH_JOh1g74Q&e=2097839244&scheme=https
 #EXTINF:-1 tvg-id="rtv.5d9273a93631b87a3bbdc883bb3a58cb" tvg-name="Ариг Ус 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.5d9273a93631b87a3bbdc883bb3a58cb.png",Ариг Ус 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/5d9273a93631b87a3bbdc883bb3a58cb/index.m3u8?s=FWbFOR1H3WBs_BLgfHP2Mw&e=2097796642&scheme=https
+https://bl.rutube.ru/livestream/5d9273a93631b87a3bbdc883bb3a58cb/index.m3u8?s=U-q_yHdEaVbDykNjK4RN_g&e=2097839245&scheme=https
 #EXTINF:-1 tvg-id="rtv.72ced5d533f940251e5e4bd5d61f6bc9" tvg-name="ДОН 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.72ced5d533f940251e5e4bd5d61f6bc9.png",ДОН 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/72ced5d533f940251e5e4bd5d61f6bc9/index.m3u8?s=-4ifBsxlDb3F1Jd3q1LGOg&e=2097796643&scheme=https
+https://bl.rutube.ru/livestream/72ced5d533f940251e5e4bd5d61f6bc9/index.m3u8?s=ljMTkbnLs3kDpPu3GobcpQ&e=2097839246&scheme=https
 #EXTINF:-1 tvg-id="rtv.9b482361d6c845f7d70eafc98356d8bf" tvg-name="АРИС 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.9b482361d6c845f7d70eafc98356d8bf.png",АРИС 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=mqrVrZA4ybIwrDARCdSNzA&e=2097796644&scheme=https
+https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=U0YhTUvyetZyXrm1YOt42Q&e=2097839247&scheme=https
 #EXTINF:-1 tvg-id="rtv.3053eeaecc60e0adef57b81d3498fdd0" tvg-name="ВЕТТА 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.3053eeaecc60e0adef57b81d3498fdd0.png",ВЕТТА 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=DYc8gkTr-0j_MPtKL7Nftg&e=2097796645&scheme=https
+https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=1-n5IBwPE6tup6EfEnJ2yw&e=2097839247&scheme=https
 #EXTINF:-1 tvg-id="rtv.43269ba8fb179e298b1e497f557e8d2d" tvg-name="Мир 24" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.43269ba8fb179e298b1e497f557e8d2d.png",Мир 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/43269ba8fb179e298b1e497f557e8d2d/index.m3u8?s=LJcotQrnHiAsmZxtEu_o7A&e=2097796645&scheme=https
+https://bl.rutube.ru/livestream/43269ba8fb179e298b1e497f557e8d2d/index.m3u8?s=efEX-CkD5V8828tVLaChqw&e=2097839248&scheme=https
 #EXTINF:-1 tvg-id="rtv.afef67d151b5a607dee1ef0aa299a52c" tvg-name="Мир" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.afef67d151b5a607dee1ef0aa299a52c.png",Мир
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/afef67d151b5a607dee1ef0aa299a52c/index.m3u8?s=nLvint2WGNkMpFirDWkj9A&e=2097796646&scheme=https
+https://bl.rutube.ru/livestream/afef67d151b5a607dee1ef0aa299a52c/index.m3u8?s=AEFLh3iGs_ncnlfafw8sdA&e=2097839249&scheme=https
 #EXTINF:-1 tvg-id="rtv.52a1592710d8803b0570bfef9d2fbeff" tvg-name="Губерния 33" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.52a1592710d8803b0570bfef9d2fbeff.png",Губерния 33
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=INk7CBSg9dC5Ya2xphjqxw&e=2097796647&scheme=https
+https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=aqmkrhR3c0oHEkfxcq8nxQ&e=2097839249&scheme=https
 #EXTINF:-1 tvg-id="rtv.57486bf8e1c01d16a5a939c463867fab" tvg-name="Рифей-ТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.57486bf8e1c01d16a5a939c463867fab.png",Рифей-ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=KtYrOFUERiPvR12EPzQlzg&e=2097796648&scheme=https
+https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=AnwL91g4q6N_30rXXQG1fQ&e=2097839249&scheme=https
 #EXTINF:-1 tvg-id="rtv.740503607d216b5d467694a1e8fb39a8" tvg-name="ТМК" group-title="Rutube",ТМК
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/740503607d216b5d467694a1e8fb39a8/index.m3u8?s=h9tIHVzuYiik0Sl13ew1XQ&e=2097796649&scheme=https
+https://bl.rutube.ru/livestream/740503607d216b5d467694a1e8fb39a8/index.m3u8?s=su-qV9lN-ySR728cCmvPPA&e=2097839250&scheme=https
 #EXTINF:-1 tvg-id="rtv.0064bd09060c8b8469fef19f269e8a8a" tvg-name="Мой мир" group-title="Rutube",Мой мир
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/0064bd09060c8b8469fef19f269e8a8a/index.m3u8?s=IGKv-UxuxKKjkqRIzw_eGQ&e=2097796649&scheme=https
+https://bl.rutube.ru/livestream/0064bd09060c8b8469fef19f269e8a8a/index.m3u8?s=Tzp_1NBk_TBfMFtj-6oyeg&e=2097839250&scheme=https
 #EXTINF:-1 tvg-id="rtv.f372aa2aff09518d050ecdf70956012c" tvg-name="КРИК-ТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.f372aa2aff09518d050ecdf70956012c.png",КРИК-ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/f372aa2aff09518d050ecdf70956012c/index.m3u8?s=VbKN7OefBD2yV23nqD_C4g&e=2097796650&scheme=https
+https://bl.rutube.ru/livestream/f372aa2aff09518d050ecdf70956012c/index.m3u8?s=Y5tDvPo39s6b068zqqDMxw&e=2097839251&scheme=https
 #EXTINF:-1 tvg-id="rtv.1932f750f00f3a742a1d90c62d0076ad" tvg-name="Своё ТВ Ставрополь" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.1932f750f00f3a742a1d90c62d0076ad.png",Своё ТВ Ставрополь
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/1932f750f00f3a742a1d90c62d0076ad/index.m3u8?s=00RszpRgqWRnsEW7i8Q3Sg&e=2097796651&scheme=https
+https://bl.rutube.ru/livestream/1932f750f00f3a742a1d90c62d0076ad/index.m3u8?s=WxC-BUcMZw2GThO1IO7krA&e=2097839252&scheme=https
 #EXTINF:-1 tvg-id="rtv.f6a6d5c955180d0d0f80c66d0b6150d3" tvg-name="Вместе-РФ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.f6a6d5c955180d0d0f80c66d0b6150d3.png",Вместе-РФ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=bdQr7AWbdWpto8zaQemlXQ&e=2097796651&scheme=https
+https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=CFuSWBaIEi7XsO-QhWXaXg&e=2097839252&scheme=https
 #EXTINF:-1 tvg-id="rtv.ff5c11c9a51750f5d33427762abc315c" tvg-name="Продвижение" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.ff5c11c9a51750f5d33427762abc315c.png",Продвижение
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=FDbKMuSf6DQI4CvIgDgFoA&e=2097796652&scheme=https
+https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=vOBRuaIztQMNj2fy5paIAw&e=2097839253&scheme=https
 #EXTINF:-1 tvg-id="rtv.342a3e4f3c9bb0d7830a52af0d956c44" tvg-name="Импульс Севера" group-title="Rutube",Импульс Севера
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/342a3e4f3c9bb0d7830a52af0d956c44/index.m3u8?s=0-pM_qHSVqiegqvMT-A--w&e=2097796652&scheme=https
+https://bl.rutube.ru/livestream/342a3e4f3c9bb0d7830a52af0d956c44/index.m3u8?s=J54XafdTA37jObuvitXjZw&e=2097839253&scheme=https
 #EXTINF:-1 tvg-id="rtv.695f0fdefc96b6f7f2b4a311b71f596b" tvg-name="Самотлор (Нижневартовск)" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.695f0fdefc96b6f7f2b4a311b71f596b.png",Самотлор (Нижневартовск)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=_Z9_7vos0Ct6Tg8Ts4B9ow&e=2097796654&scheme=https
+https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=D_QSzojknfx7Oxv2rSpwiw&e=2097839254&scheme=https
 #EXTINF:-1 tvg-id="rtv.b4c501ea4129408a3c195f9ae4359c0e" tvg-name="НТС (Иркутск)" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.b4c501ea4129408a3c195f9ae4359c0e.png",НТС (Иркутск)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=lT9pbb4KqnRQPUtN9qJY_w&e=2097796655&scheme=https
+https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=8qrDq0kGXQof5ivFGHjv-Q&e=2097839254&scheme=https
 #EXTINF:-1 tvg-id="rtv.ce34005d3db841e15eecb7e31749adf6" tvg-name="Евразия" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.ce34005d3db841e15eecb7e31749adf6.png",Евразия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/ce34005d3db841e15eecb7e31749adf6/index.m3u8?s=_0aBwSnr1FfcWhGAlkcFlg&e=2097796655&scheme=https
+https://bl.rutube.ru/livestream/ce34005d3db841e15eecb7e31749adf6/index.m3u8?s=9Zao2Zv4yhvcwRYvS1y2cg&e=2097839254&scheme=https
 #EXTINF:-1 tvg-id="rtv.0115cdc35fb5234242a89de98137dca9" tvg-name="ТОЛК" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.0115cdc35fb5234242a89de98137dca9.png",ТОЛК
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/0115cdc35fb5234242a89de98137dca9/index.m3u8?s=W_EPo_XzvL5Qe0GXdLw4bw&e=2097796656&scheme=https
+https://bl.rutube.ru/livestream/0115cdc35fb5234242a89de98137dca9/index.m3u8?s=eNzeAFyR3XBVEcT9a_8UaQ&e=2097839255&scheme=https
 #EXTINF:-1 tvg-id="rtv.333f94ef9af118c0ac51006243053e07" tvg-name="ННТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.333f94ef9af118c0ac51006243053e07.png",ННТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=mcGmzez9Iy-qNDfpK7ueVA&e=2097796657&scheme=https
+https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=ZrxUI2ZeB90lP-ZsZ4cAXA&e=2097839255&scheme=https
 #EXTINF:-1 tvg-id="rtv.1839496ed8242ed47f5c540e25d4ba3f" tvg-name="МТВ Волгоград" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.1839496ed8242ed47f5c540e25d4ba3f.png",МТВ Волгоград
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/1839496ed8242ed47f5c540e25d4ba3f/index.m3u8?s=uTDqrNde1gtTDyThkKK3oQ&e=2097796658&scheme=https
+https://bl.rutube.ru/livestream/1839496ed8242ed47f5c540e25d4ba3f/index.m3u8?s=hDwtmwNi0bSCJFiFsbMLaA&e=2097839256&scheme=https
 #EXTINF:-1 tvg-id="rtv.5835cd10c04311e400f2ed19b1b2fe8b" tvg-name="Енисей +4 (Орион)" group-title="Rutube",Енисей +4 (Орион)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/5835cd10c04311e400f2ed19b1b2fe8b/index.m3u8?s=c5BJOdTY99DTfUNbzQt22g&e=2097796659&scheme=https
+https://bl.rutube.ru/livestream/5835cd10c04311e400f2ed19b1b2fe8b/index.m3u8?s=rkrDLgf12dukmBMJmitPbA&e=2097839256&scheme=https
 #EXTINF:-1 tvg-id="rtv.92aa15b4975d9f63c4e0b82e3b7af463" tvg-name="БСТ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.92aa15b4975d9f63c4e0b82e3b7af463.png",БСТ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/92aa15b4975d9f63c4e0b82e3b7af463/index.m3u8?s=vBWrWLEM35xlkLGqbey7GQ&e=2097796659&scheme=https
+https://bl.rutube.ru/livestream/92aa15b4975d9f63c4e0b82e3b7af463/index.m3u8?s=rfa6dFGokefsfTSYCd3GgQ&e=2097839257&scheme=https
 #EXTINF:-1 tvg-id="rtv.601ca3d760de90391c18772e43d5190e" tvg-name="Юрган" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.601ca3d760de90391c18772e43d5190e.png",Юрган
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/601ca3d760de90391c18772e43d5190e/index.m3u8?s=0nXp8zZ6dDutzU0WWtPWgg&e=2097796660&scheme=https
+https://bl.rutube.ru/livestream/601ca3d760de90391c18772e43d5190e/index.m3u8?s=rFJroYqh1Y9qi3dYrlHP4g&e=2097839257&scheme=https
 #EXTINF:-1 tvg-id="rtv.91815da4edb167b5bd617bae490e57da" tvg-name="Царьград" group-title="Rutube",Царьград
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=pzNuFmhIhGR88wWCMJIM_w&e=2097796660&scheme=https
+https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=fn59bzRsY53LnVXxciRlUw&e=2097839258&scheme=https
 #EXTINF:-1 tvg-id="rtv.9927a61345cbec5aac6558f6c5454d61" tvg-name="Омск ТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.9927a61345cbec5aac6558f6c5454d61.png",Омск ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=9fLMmJttOOxFNO4bTG82Jg&e=2097796661&scheme=https
+https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=zRff4VwOFLNwHLbBirsnaQ&e=2097839259&scheme=https
 #EXTINF:-1 tvg-id="rtv.68b2533a29f7de163842baf1b9dfc17e" tvg-name="ТБВ" group-title="Rutube",ТБВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=1i-C-cllxMF_fsFWvcX8xg&e=2097796662&scheme=https
+https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=3Uh0ngOHrFor_fvvhVMF_w&e=2097839260&scheme=https
 #EXTINF:-1 tvg-id="rtv.31bd9a668e5dfe5feddb988c96c0998c" tvg-name="Мир Белогорья" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.31bd9a668e5dfe5feddb988c96c0998c.png",Мир Белогорья
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/31bd9a668e5dfe5feddb988c96c0998c/index.m3u8?s=jMuEdIoLJQzivEp26t1Akw&e=2097796663&scheme=https
+https://bl.rutube.ru/livestream/31bd9a668e5dfe5feddb988c96c0998c/index.m3u8?s=9dQJNXFHKbHbqDeIHtZYCg&e=2097839261&scheme=https
 #EXTINF:-1 tvg-id="rtv.c0de1d61969a7fbdf6c68ca0b8a67769" tvg-name="Ямал-Регион" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.c0de1d61969a7fbdf6c68ca0b8a67769.png",Ямал-Регион
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=2hDuHaiZkaENF10R5yrX9A&e=2097796664&scheme=https
+https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=rBU_cz4DgqRcczw4-X490Q&e=2097839261&scheme=https
 #EXTINF:-1 tvg-id="rtv.671239d68ada3000a154a68efa0c7813" tvg-name="БТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.671239d68ada3000a154a68efa0c7813.png",БТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=cVKT4DES5oVO9-mfxRB_fA&e=2097796665&scheme=https
+https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=feF1HP0cNvJiaeIwhsZkUw&e=2097839262&scheme=https
 #EXTINF:-1 tvg-id="rtv.15bb032337c7425983757d211713eb7d" tvg-name="Магас" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.15bb032337c7425983757d211713eb7d.png",Магас
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=MasTLoy-g5AuCxVdJfAbmw&e=2097796666&scheme=https
+https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=qKbZ1zcuy49KP_SOTTgXsg&e=2097839262&scheme=https
 #EXTINF:-1 tvg-id="rtv.b7d879feefadde4e04e516dde89012cd" tvg-name="Первый Ярославский" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.b7d879feefadde4e04e516dde89012cd.png",Первый Ярославский
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/b7d879feefadde4e04e516dde89012cd/index.m3u8?s=Ii6EfkC9Peulu3oJnKsmcA&e=2097796667&scheme=https
+https://bl.rutube.ru/livestream/b7d879feefadde4e04e516dde89012cd/index.m3u8?s=lQkSep1fc2QcOa9NbRhLTw&e=2097839263&scheme=https
 #EXTINF:-1 tvg-id="rtv.3bbbfe178e58ca0830a701e0624f20d8" tvg-name="Первый крымский" group-title="Rutube" tvg-logo="https://abc.doas.top/picons/pervy-krymsky.png",Первый крымский
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/3bbbfe178e58ca0830a701e0624f20d8/index.m3u8?s=pL-ByHlpxpuHLfbZmb4wkw&e=2097796667&scheme=https
+https://bl.rutube.ru/livestream/3bbbfe178e58ca0830a701e0624f20d8/index.m3u8?s=4y83uBC4521HH3DawFUnAg&e=2097839264&scheme=https
 #EXTINF:-1 tvg-id="rtv.faa934385b83f9e8a92f5484defae5fa" tvg-name="ОТР" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.faa934385b83f9e8a92f5484defae5fa.png",ОТР
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=3TzzxpJRL-zuYaeRZP-I7w&e=2097796668&scheme=https
+https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=w-J-oXE8NwhACrcABN7onQ&e=2097839265&scheme=https
 #EXTINF:-1 tvg-id="rtv.503a8ac5ca6d738f05a147764f70215b" tvg-name="Истоки Орёл" group-title="Rutube",Истоки Орёл
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/503a8ac5ca6d738f05a147764f70215b/index.m3u8?s=FHyNosgJqli-TbrREDYfcA&e=2097796669&scheme=https
+https://bl.rutube.ru/livestream/503a8ac5ca6d738f05a147764f70215b/index.m3u8?s=Kb_AC5O1bgZlRgRpGeF1Yg&e=2097839265&scheme=https
 #EXTINF:-1 tvg-id="rtv.07beff61e617797db550cc3a5f6ad92b" tvg-name="360" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.07beff61e617797db550cc3a5f6ad92b.png",360
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=wPcTalmAqEqZnrPOcHHWtQ&e=2097796669&scheme=https
+https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=Y18iRyWKoWinaT7o8YB3og&e=2097839266&scheme=https
 #EXTINF:-1 tvg-id="rtv.3fd26103b82508289ef7b7f60c77d9c8" tvg-name="Прима" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.3fd26103b82508289ef7b7f60c77d9c8.png",Прима
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/3fd26103b82508289ef7b7f60c77d9c8/index.m3u8?s=oX-Qrr_z4nP_h91npoHpVQ&e=2097796670&scheme=https
+https://bl.rutube.ru/livestream/3fd26103b82508289ef7b7f60c77d9c8/index.m3u8?s=s5NcZwPGKw30avp6-iPnDw&e=2097839266&scheme=https
 #EXTINF:-1 tvg-id="rtv.df0faa92ca3f1d7df057c202fd4b21c4" tvg-name="АСТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.df0faa92ca3f1d7df057c202fd4b21c4.png",АСТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/df0faa92ca3f1d7df057c202fd4b21c4/index.m3u8?s=PQ8zPBdDDM1e0-B6mvnqBg&e=2097796670&scheme=https
+https://bl.rutube.ru/livestream/df0faa92ca3f1d7df057c202fd4b21c4/index.m3u8?s=zsFjkSbl19-K0wfEmgaj-Q&e=2097839267&scheme=https
 #EXTINF:-1 tvg-id="rtv.c9e26bf5c003fd8d477200065ca1a05f" tvg-name="10 канал" group-title="Rutube",10 канал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=VDPo1Zby2Ir1fOnQa3E3hw&e=2097796671&scheme=https
+https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=O5M0FElZQrEv6kXymGD1TA&e=2097839268&scheme=https
 #EXTINF:-1 tvg-id="rtv.7d6d8c8fc5c6e02d9c0b78eb451f3bd0" tvg-name="Канал 12" group-title="Rutube",Канал 12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=iGMKlzLuq2XRLeVoswgjCg&e=2097796671&scheme=https
+https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=hvV2WwdRXpEUPVN0DuFofg&e=2097839269&scheme=https
 #EXTINF:-1 tvg-id="rtv.2bbfa9ebf9d79ade480d7281fcef1008" tvg-name="Спас" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.2bbfa9ebf9d79ade480d7281fcef1008.png",Спас
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=Jy2QvMxCnraMcJR5nmpTMg&e=2097796672&scheme=https
+https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=RcsLAexxYvIrpUl9Eb9now&e=2097839270&scheme=https
 #EXTINF:-1 tvg-id="rtv.ec5267347fa50d03edba227906eba679" tvg-name="Наше Аниме" group-title="Rutube",Наше Аниме
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=VGhIRnWlqtolM-1md7rAAw&e=2097796672&scheme=https
+https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=rWWmyv7aXpWUtgnWp1jfgQ&e=2097839275&scheme=https
 #EXTINF:-1 tvg-id="rtv.478a825bfd784e1e9de08ceceb3d2121" tvg-name="Рика и Морти" group-title="Rutube",Рика и Морти
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=twK7X1hCFWUkL9-nP3--5w&e=2097796672&scheme=https
+https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=3XIl-bMlpKwJwCm9RovrKg&e=2097839276&scheme=https
 #EXTINF:-1 tvg-id="rtv.b3019a8983105f5e33f038246f860c32" tvg-name="Анимач" group-title="Rutube",Анимач
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=J-eYGfC9HgObw9B9xD68xw&e=2097796673&scheme=https
+https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=GRU3pGSS3t63TUYlM7o94A&e=2097839284&scheme=https
 #EXTINF:-1 tvg-id="rtv.5cc3ad508ccf825b275c2815ba05d2f7" tvg-name="Ретро аниме" group-title="Rutube",Ретро аниме
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=ZYUsdfQuxETTpKKgQQPq3A&e=2097796673&scheme=https
+https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=cfGXoOQsRtlyq97HHkhQ9Q&e=2097839285&scheme=https
 #EXTINF:-1 tvg-id="rtv.bc2933d28daf33f5a68257ebc72787cd" tvg-name="Мультимейшин" group-title="Rutube",Мультимейшин
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=J8uHuQ1P5HBn6hrh4gh5Cw&e=2097796674&scheme=https
+https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=gpiRJZMzJGM4e_QVDYQ9Jg&e=2097839285&scheme=https
 #EXTINF:-1 tvg-id="rtv.76de13007ff82a001f786f148e9fd39a" tvg-name="Мультач" group-title="Rutube",Мультач
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=-3X0209HLMlezmX9PNAotQ&e=2097796674&scheme=https
+https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=6tM9PnvHomtadrxftKGJKA&e=2097839286&scheme=https
 #EXTINF:-1 tvg-id="rtv.9ad2099eed71b4a0e577292c3bfd0708" tvg-name="Радость моя" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.9ad2099eed71b4a0e577292c3bfd0708.png",Радость моя
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=skXc2ldioQrAnppOdCha3A&e=2097796675&scheme=https
+https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=odcNBExzzUBQHch1gcLwmw&e=2097839286&scheme=https
 #EXTINF:-1 tvg-id="rtv.25a96d214a176541fba1d342ac760ee9" tvg-name="Мультаташечки" group-title="Rutube",Мультаташечки
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=q-HQNH6xIRWBX6ecLO4Qhw&e=2097796675&scheme=https
+https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=B-4yUeIH7ou4QFDkCj40JA&e=2097839287&scheme=https
 #EXTINF:-1 tvg-id="rtv.2f052691c75d72b3ed7f3c33ea956a41" tvg-name="Смайлик ТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.2f052691c75d72b3ed7f3c33ea956a41.png",Смайлик ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=ZrNCGMyxTEY45RZPOEW0RA&e=2097796675&scheme=https
+https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=TWgllq3mFqoESFeqbcQHkw&e=2097839288&scheme=https
 #EXTINF:-1 tvg-id="rtv.2dba20a8405e57935827cb5721c2b759" tvg-name="Солнце" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.2dba20a8405e57935827cb5721c2b759.png",Солнце
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/2dba20a8405e57935827cb5721c2b759/index.m3u8?s=h_oUVjHURc0nH2P8oUPYvQ&e=2097796676&scheme=https
+https://bl.rutube.ru/livestream/2dba20a8405e57935827cb5721c2b759/index.m3u8?s=Xw30hxQPITjngrdozcjDVA&e=2097839289&scheme=https
 #EXTINF:-1 tvg-id="rtv.d2119cfb95146b3983cf05c1fe35e66f" tvg-name="Cartoon Network" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.d2119cfb95146b3983cf05c1fe35e66f.png",Cartoon Network
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=rxBcQxDW49y2AqRs2grS3w&e=2097796676&scheme=https
+https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=K4LVXzbox-6kcwCd9d6d6Q&e=2097839289&scheme=https
 #EXTINF:-1 tvg-id="rtv.ed497bdb28846536f3928849f8f7e469" tvg-name="Ключайка" group-title="Rutube",Ключайка
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=QpuJXA4chYr5TB_fOBx-bA&e=2097796676&scheme=https
+https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=ZZmi-z6H3WhqulYxWCoq8A&e=2097839290&scheme=https
 #EXTINF:-1 tvg-id="rtv.e7e04192431a24a750fd8704fa221461" tvg-name="Музыкальные клипы" group-title="Rutube",Музыкальные клипы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=DfpURzosC-QFE7NDHRHXyg&e=2097796677&scheme=https
+https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=sy_M4RhkZJoDk5O8gMYIUA&e=2097839290&scheme=https
 #EXTINF:-1 tvg-id="rtv.18eda61a347b781dd765b410133ef33a" tvg-name="Смотри Радио" group-title="Rutube",Смотри Радио
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=uEKShy67etchBflr0o71xA&e=2097796677&scheme=https
+https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=vaEp9p2NewSkv_pkAr0-zQ&e=2097839291&scheme=https
 #EXTINF:-1 tvg-id="rtv.bc1b811349f526188c839d377913e16a" tvg-name="Kronehit TV" group-title="Rutube",Kronehit TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/bc1b811349f526188c839d377913e16a/index.m3u8?s=2vWIGhLYOd7cm0gEGbU5sw&e=2097796677&scheme=https
+https://bl.rutube.ru/livestream/bc1b811349f526188c839d377913e16a/index.m3u8?s=CF7BON35AGRuNilHrxRfMg&e=2097839292&scheme=https
 #EXTINF:-1 tvg-id="rtv.8e9da41366fcb497aaeade579f0d715f" tvg-name="Activa TV" group-title="Rutube",Activa TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/8e9da41366fcb497aaeade579f0d715f/index.m3u8?s=LB1qPxycHHzeMr6vOaWTAQ&e=2097796678&scheme=https
+https://bl.rutube.ru/livestream/8e9da41366fcb497aaeade579f0d715f/index.m3u8?s=S7rCoIEdJZkQ6oVhaKfc7w&e=2097839292&scheme=https
 #EXTINF:-1 tvg-id="rtv.b1eb8e90d7e636677b3eb73b4fcbb717" tvg-name="RU.TV" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.b1eb8e90d7e636677b3eb73b4fcbb717.png",RU.TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=p6UiYcpFjxvVdl8h2EAw6g&e=2097796678&scheme=https
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=MWHjfy_7oavcMtE8pzQcWQ&e=2097839293&scheme=https
 #EXTINF:-1 tvg-id="rtv.df6fe73494a26f74da51573fd97b9baa" tvg-name="МузТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.df6fe73494a26f74da51573fd97b9baa.png",МузТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=iromm__dT_xFjtGZvQIwJw&e=2097796678&scheme=https
+https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=9Wpb7yRdUUD8BtHuCrJ34A&e=2097839294&scheme=https
 #EXTINF:-1 tvg-id="rtv.5a294ae1ed12c44c7053301fb5fa9ba0" tvg-name="ТНТ Music" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.5a294ae1ed12c44c7053301fb5fa9ba0.png",ТНТ Music
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=KMFgULVkX05zwUEujEr6UQ&e=2097796679&scheme=https
+https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=X0t-m2Jm226UL9H6XLPP8g&e=2097839294&scheme=https
 #EXTINF:-1 tvg-id="rtv.965a025e4ebbaf0957415f80c6de8534" tvg-name="ММТВ" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.965a025e4ebbaf0957415f80c6de8534.png",ММТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=RqTGu2Y79gUrRQEU28XEIQ&e=2097796679&scheme=https
+https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=yXKbDNHbehNoNvIJ-s5Jmw&e=2097839295&scheme=https
 #EXTINF:-1 tvg-id="rtv.047ba54d846ee185b4209a797a2ae138" tvg-name="Now Rock" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.047ba54d846ee185b4209a797a2ae138.png",Now Rock
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/047ba54d846ee185b4209a797a2ae138/index.m3u8?s=-CwTOo84dpSBQRHH0IHH-g&e=2097796680&scheme=https
+https://bl.rutube.ru/livestream/047ba54d846ee185b4209a797a2ae138/index.m3u8?s=7PiNxjU4ZxZ3GhHEYzd6wA&e=2097839295&scheme=https
 #EXTINF:-1 tvg-id="rtv.d1dff14680d4c84e27908983375f7e89" tvg-name="МузСоюз" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.d1dff14680d4c84e27908983375f7e89.png",МузСоюз
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/d1dff14680d4c84e27908983375f7e89/index.m3u8?s=s3UjeRfhtVvwmgYalGIt6Q&e=2097796680&scheme=https
+https://bl.rutube.ru/livestream/d1dff14680d4c84e27908983375f7e89/index.m3u8?s=zGElt8Z8ywxuKGE17WBgbA&e=2097839295&scheme=https
 #EXTINF:-1 tvg-id="rtv.351f0e84a7db69a73658bbf61debcf62" tvg-name="Record Супердискотека 90х" group-title="Rutube",Record Супердискотека 90х
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=jCon3w2tyg0Qj_Ej_CZyMw&e=2097796680&scheme=https
+https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=IrUNiifeqyVbucY6GVgPlA&e=2097839296&scheme=https
 #EXTINF:-1 tvg-id="rtv.c7b8a6f89c95f9d224d7811d4489d5f7" tvg-name="Record Big Hits" group-title="Rutube",Record Big Hits
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/c7b8a6f89c95f9d224d7811d4489d5f7/index.m3u8?s=hN-kbP2xa4FxBNKR3Ol0CA&e=2097796681&scheme=https
+https://bl.rutube.ru/livestream/c7b8a6f89c95f9d224d7811d4489d5f7/index.m3u8?s=nXBhLB8ihuu0kfdsL_oznA&e=2097839296&scheme=https
 #EXTINF:-1 tvg-id="rtv.a1bad1d3fee40a92df8f3d8d3de16821" tvg-name="Record Rock" group-title="Rutube",Record Rock
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/a1bad1d3fee40a92df8f3d8d3de16821/index.m3u8?s=ftOliKWU7UIMqigp-1K2Mw&e=2097796682&scheme=https
+https://bl.rutube.ru/livestream/a1bad1d3fee40a92df8f3d8d3de16821/index.m3u8?s=fkmGjhloA3p-K3NEeKRBzw&e=2097839297&scheme=https
 #EXTINF:-1 tvg-id="rtv.21675e5154442266a0c154f168a6b019" tvg-name="Record Dance Radio" group-title="Rutube",Record Dance Radio
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/21675e5154442266a0c154f168a6b019/index.m3u8?s=IEWPyDbq2fnIjFL0AlhK7w&e=2097796682&scheme=https
+https://bl.rutube.ru/livestream/21675e5154442266a0c154f168a6b019/index.m3u8?s=oiwg33Aqfbi6znQH69TGXg&e=2097839297&scheme=https
 #EXTINF:-1 tvg-id="rtv.b5f4e1d43e11888455a0a66f0872e77b" tvg-name="Record Russian Hits" group-title="Rutube",Record Russian Hits
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=jZER4y3Q5KoBcgsWrfCXKQ&e=2097796682&scheme=https
+https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=wVrh_3WDNDRPfM6iGD5SSQ&e=2097839297&scheme=https
 #EXTINF:-1 tvg-id="rtv.b575eaf54bd00d5fb079c55988bc0f24" tvg-name="Record Гоп FM" group-title="Rutube",Record Гоп FM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=Qh9R-shfWLrtGDejc2lMGA&e=2097796683&scheme=https
+https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=-kuNtaNwYPOJo0J0Z6aD0g&e=2097839298&scheme=https
 #EXTINF:-1 tvg-id="rtv.60b73481dcc9880850f22690142c8d17" tvg-name="Record Megamix" group-title="Rutube",Record Megamix
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/60b73481dcc9880850f22690142c8d17/index.m3u8?s=4gIW4N9qM4KnYWL5RF0uPA&e=2097796683&scheme=https
+https://bl.rutube.ru/livestream/60b73481dcc9880850f22690142c8d17/index.m3u8?s=9dv5oT0uxTvhneFS9OLd7w&e=2097839298&scheme=https
 #EXTINF:-1 tvg-id="rtv.2f3e5c6a66617c063f12d8d5d49248c7" tvg-name="Record Russian Mix" group-title="Rutube",Record Russian Mix
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/2f3e5c6a66617c063f12d8d5d49248c7/index.m3u8?s=4XJa0bnDXIeN0WRLbOoApA&e=2097796683&scheme=https
+https://bl.rutube.ru/livestream/2f3e5c6a66617c063f12d8d5d49248c7/index.m3u8?s=PbdJPMADKxEbcLX-ebn1BA&e=2097839299&scheme=https
 #EXTINF:-1 tvg-id="rtv.9249feec1c78e5414f68ecf40a6645d2" tvg-name="Record Deep" group-title="Rutube",Record Deep
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/9249feec1c78e5414f68ecf40a6645d2/index.m3u8?s=PDpriSrruCIHOL6SCRJiiw&e=2097796684&scheme=https
+https://bl.rutube.ru/livestream/9249feec1c78e5414f68ecf40a6645d2/index.m3u8?s=AoaRsY8h7nuL1A4IBiDk_w&e=2097839299&scheme=https
 #EXTINF:-1 tvg-id="rtv.f972da70f03eee3d14fcff4113a8b6e4" tvg-name="Record Phonk" group-title="Rutube",Record Phonk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/f972da70f03eee3d14fcff4113a8b6e4/index.m3u8?s=yfq-CRZAn0Fbm90Y6Q7LFQ&e=2097796684&scheme=https
+https://bl.rutube.ru/livestream/f972da70f03eee3d14fcff4113a8b6e4/index.m3u8?s=XTgQfbqbP275lnnAUNhamw&e=2097839300&scheme=https
 #EXTINF:-1 tvg-id="rtv.149b862a6f45faed8800e28c15066c21" tvg-name="Record Chill House" group-title="Rutube",Record Chill House
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/149b862a6f45faed8800e28c15066c21/index.m3u8?s=oBCw4hOlu-a-6hall_mB6w&e=2097796684&scheme=https
+https://bl.rutube.ru/livestream/149b862a6f45faed8800e28c15066c21/index.m3u8?s=svQhHL-edYzz97cvnAY4MQ&e=2097839300&scheme=https
 #EXTINF:-1 tvg-id="rtv.dc756dfadfdb320e9cec39b35def79e3" tvg-name="Record Drum n Bass" group-title="Rutube",Record Drum n Bass
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/dc756dfadfdb320e9cec39b35def79e3/index.m3u8?s=jOSSAT8jiiNeFxQvkfsqeA&e=2097796685&scheme=https
+https://bl.rutube.ru/livestream/dc756dfadfdb320e9cec39b35def79e3/index.m3u8?s=Ao9jColj98oszDiDw2Lvog&e=2097839301&scheme=https
 #EXTINF:-1 tvg-id="rtv.6ad623fe9b908f3823c47e77cd981cd4" tvg-name="Record Chill-Out" group-title="Rutube",Record Chill-Out
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/6ad623fe9b908f3823c47e77cd981cd4/index.m3u8?s=Hv2v4Bv4n8UJ62eHAA0ffw&e=2097796685&scheme=https
+https://bl.rutube.ru/livestream/6ad623fe9b908f3823c47e77cd981cd4/index.m3u8?s=PF2dfkXHOtpMwADZ4tknBg&e=2097839301&scheme=https
 #EXTINF:-1 tvg-id="rtv.a385dcd78395ea7740d1aed28980fe6c" tvg-name="Record Techno by Innocence" group-title="Rutube",Record Techno by Innocence
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/a385dcd78395ea7740d1aed28980fe6c/index.m3u8?s=iNACks21Inj6mGe4PunqOQ&e=2097796685&scheme=https
+https://bl.rutube.ru/livestream/a385dcd78395ea7740d1aed28980fe6c/index.m3u8?s=kbyMmPdvfEhxGtqsr6vgAA&e=2097839302&scheme=https
 #EXTINF:-1 tvg-id="rtv.26aeb9043f519687846255556ee891aa" tvg-name="Record Trance" group-title="Rutube",Record Trance
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=nCUd_yXzLcUyboJRYpCNAw&e=2097796686&scheme=https
+https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=zhaA6wI4m5Fzd-M31y1xow&e=2097839302&scheme=https
 #EXTINF:-1 tvg-id="rtv.f712ae5ff3db23ec09b3674133d44daa" tvg-name="VIVA Russia HD" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.f712ae5ff3db23ec09b3674133d44daa.png",VIVA Russia HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=K--S_yYStXFVkFT5irEJAg&e=2097796686&scheme=https
+https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=pSNBJP21PqbUBPu-hGi1Nw&e=2097839303&scheme=https
 #EXTINF:-1 tvg-id="rtv.11bbbec75a2ceb8cf446ad16813c6eec" tvg-name="Матч ТВ HD" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.11bbbec75a2ceb8cf446ad16813c6eec.png",Матч ТВ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=syFPZfmMPMGus5NyihnfSA&e=2097796687&scheme=https
+https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=7LrkU3RQvbM_DQbCdG90Vw&e=2097839303&scheme=https
 #EXTINF:-1 tvg-id="rtv.7a485ef5da9fe50ba939f36ca3e6ed96" tvg-name="NHL Network [US]" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.7a485ef5da9fe50ba939f36ca3e6ed96.png",NHL Network [US]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/7a485ef5da9fe50ba939f36ca3e6ed96/index.m3u8?s=Ue5mXqr6Uh9BBIlt_3mVCg&e=2097796687&scheme=https
+https://bl.rutube.ru/livestream/7a485ef5da9fe50ba939f36ca3e6ed96/index.m3u8?s=kp7mewd8C74ePGK9nVk1hg&e=2097839303&scheme=https
 #EXTINF:-1 tvg-id="rtv.3aa782bace452e7c4b9f81d767512147" tvg-name="TNT SPORTS 1 HD" group-title="Rutube",TNT SPORTS 1 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/3aa782bace452e7c4b9f81d767512147/index.m3u8?s=Ai3HGBgc8-2Kx-iMZDAMRQ&e=2097796687&scheme=https
+https://bl.rutube.ru/livestream/3aa782bace452e7c4b9f81d767512147/index.m3u8?s=uH1jsKGsuJDvv5d6nAaHVw&e=2097839304&scheme=https
 #EXTINF:-1 tvg-id="rtv.45b30eef1b89857182b03db2c25631d9" tvg-name="Red Bull TV" group-title="Rutube",Red Bull TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/45b30eef1b89857182b03db2c25631d9/index.m3u8?s=P8NLScNrfmB22zPNFUZi4g&e=2097796688&scheme=https
+https://bl.rutube.ru/livestream/45b30eef1b89857182b03db2c25631d9/index.m3u8?s=TJYgqg1jO-cIg9RLQgb1MQ&e=2097839304&scheme=https
 #EXTINF:-1 tvg-id="rtv.d01241e9fd2bc2d65dbf6d74cca02f89" tvg-name="NBA TV" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.d01241e9fd2bc2d65dbf6d74cca02f89.png",NBA TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=z8Icdb9fdKLR_1Nw834DRQ&e=2097796688&scheme=https
+https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=SvH6z9d4T_R92O9A8cvyjw&e=2097839305&scheme=https
 #EXTINF:-1 tvg-id="rtv.7c13a51576b9ff2601f08f5d57dd5169" tvg-name="SKY SPORTS CRICKET" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.7c13a51576b9ff2601f08f5d57dd5169.png",SKY SPORTS CRICKET
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=31WeNECZNrvawUnFahYMAg&e=2097796689&scheme=https
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=P4mL803FeOchiwtKw_R_Uw&e=2097839305&scheme=https
 #EXTINF:-1 tvg-id="rtv.a7a17d6b994f02a80aebd69435266b58" tvg-name="Sky Sports Golf" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.a7a17d6b994f02a80aebd69435266b58.png",Sky Sports Golf
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/a7a17d6b994f02a80aebd69435266b58/index.m3u8?s=BcqjJKfCzxitJMGMlepBSA&e=2097796689&scheme=https
+https://bl.rutube.ru/livestream/a7a17d6b994f02a80aebd69435266b58/index.m3u8?s=9-HMUyAGtV8tM1_SGou7Zw&e=2097839306&scheme=https
 #EXTINF:-1 tvg-id="rtv.e5bacac3b8e730791d4cab20ae81cd8f" tvg-name="Sky Sports Premier League" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.e5bacac3b8e730791d4cab20ae81cd8f.png",Sky Sports Premier League
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=h5tCTTGiy-qHjwAg6GJDrw&e=2097796689&scheme=https
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=xOaK4Gbe8J9bNnY6IbfdQg&e=2097839306&scheme=https
 #EXTINF:-1 tvg-id="rtv.362d68a2d5d5b48dbf23522573e64d57" tvg-name="Sky Sports Racing" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.362d68a2d5d5b48dbf23522573e64d57.png",Sky Sports Racing
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/362d68a2d5d5b48dbf23522573e64d57/index.m3u8?s=YP8AKN1XUhKGJ3w5MsG7CA&e=2097796690&scheme=https
+https://bl.rutube.ru/livestream/362d68a2d5d5b48dbf23522573e64d57/index.m3u8?s=l4-E_TDDnPh_7ZmHuvXfxQ&e=2097839307&scheme=https
 #EXTINF:-1 tvg-id="rtv.5f5dc9d64b43dfc740e92f2bdf2b0d38" tvg-name="Sky Sports Tennis" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.5f5dc9d64b43dfc740e92f2bdf2b0d38.png",Sky Sports Tennis
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=p9rXBYjtPo-FncTgjwsdhQ&e=2097796690&scheme=https
+https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=j9wQtFumhjQ7U6b0f89dUQ&e=2097839307&scheme=https
 #EXTINF:-1 tvg-id="rtv.afc3073ec3efc6cb70c88ce6acaf4344" tvg-name="Sports Grid" group-title="Rutube",Sports Grid
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/afc3073ec3efc6cb70c88ce6acaf4344/index.m3u8?s=h5g81ki46Fwdp0aFXx09Sg&e=2097796691&scheme=https
+https://bl.rutube.ru/livestream/afc3073ec3efc6cb70c88ce6acaf4344/index.m3u8?s=FXjuJPdIRpSQsAxCjrM7Jw&e=2097839308&scheme=https
 #EXTINF:-1 tvg-id="rtv.9f28acb802549828d3ce7fbd8ecc17d3" tvg-name="TVS Classic Sports" group-title="Rutube",TVS Classic Sports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/9f28acb802549828d3ce7fbd8ecc17d3/index.m3u8?s=HfMFayiDwsgOu41AsJJPvQ&e=2097796691&scheme=https
+https://bl.rutube.ru/livestream/9f28acb802549828d3ce7fbd8ecc17d3/index.m3u8?s=Bw6lJ0uxIJyqPkPe749Atw&e=2097839308&scheme=https
 #EXTINF:-1 tvg-id="rtv.05550e441b09aeec53e60de66b6c47bf" tvg-name="beIN SPORTS XTRA Español" group-title="Rutube",beIN SPORTS XTRA Español
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=XAEWVEIuE645buyB3M0lvw&e=2097796691&scheme=https
+https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=SZ7Aj_aHAImCKb6I0Ur8_g&e=2097839309&scheme=https
 #EXTINF:-1 tvg-id="rtv.cc1b56aa4955a144f324ad58998513bb" tvg-name="Волейбол" group-title="Rutube" tvg-logo="https://trufan-hub.github.io/rutube-auto/logos/rtv.cc1b56aa4955a144f324ad58998513bb.png",Волейбол
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=Fsbz34SbAQbi7cqjTlThRw&e=2097796692&scheme=https
+https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5w6JuxxzZyleWV8-hS4twg&e=2097839310&scheme=https
 #EXTINF:-1 tvg-id="rtv.efc2833169ec20a3ea61197714bea6ab" tvg-name="Unbeaten" group-title="Rutube",Unbeaten
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/efc2833169ec20a3ea61197714bea6ab/index.m3u8?s=8wMK0cLw9HUAC0ySDVocMw&e=2097796692&scheme=https
+https://bl.rutube.ru/livestream/efc2833169ec20a3ea61197714bea6ab/index.m3u8?s=Fx-nggOz3ClMqmEDEOMY6A&e=2097839310&scheme=https
