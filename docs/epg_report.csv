@@ -50,7 +50,7 @@ Fox Life,rtv.f27b804a6f805cb66ff83d4930bd17ff,yes,IPTVX:exact_name
 Фильмач,rtv.300560a65014ec501a25b1f79df9ad90,no,no_current_programme
 Apple TV+Action Time,rtv.74bb437ef478a52f42198c50d4241dc7,no,no_current_programme
 Драматические фильмы,rtv.680dfe110840cf882437082b948578d6,no,no_current_programme
-Epic Media Love,rtv.21f3993ed8291b70208aa06c982c731f,yes,IPTVX:exact_name
+Epic Media Love,rtv.21f3993ed8291b70208aa06c982c731f,yes,cached_previous_match
 Epic Media Plus,rtv.0ed0696149c131d3a7349372d730d4e6,yes,cached_previous_match
 Amazon Prime Video mans' club,rtv.99f8f1d827641b766de62fe9023642fa,no,no_current_programme
 Звездные войны,rtv.dcd36c7833f9431e6e6c902515c6c3ac,no,no_current_programme
@@ -119,7 +119,7 @@ UTV,rtv.673b559e08f8b99d65a4e8fbbceb911b,yes,IPTVX:exact_name
 МТВ Волгоград,rtv.1839496ed8242ed47f5c540e25d4ba3f,yes,IPTVX:exact_name
 Енисей +4 (Орион),rtv.5835cd10c04311e400f2ed19b1b2fe8b,yes,EPG.ONE:exact_name
 БСТ,rtv.92aa15b4975d9f63c4e0b82e3b7af463,yes,IPTVX:exact_name
-Юрган,rtv.601ca3d760de90391c18772e43d5190e,yes,cached_previous_match
+Юрган,rtv.601ca3d760de90391c18772e43d5190e,yes,IPTVX:exact_name
 Царьград,rtv.91815da4edb167b5bd617bae490e57da,no,no_current_programme
 Омск ТВ,rtv.9927a61345cbec5aac6558f6c5454d61,yes,IPTVX:exact_name
 ТБВ,rtv.68b2533a29f7de163842baf1b9dfc17e,no,no_current_programme
