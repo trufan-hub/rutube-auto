@@ -50,7 +50,7 @@ Fox Life,rtv.f27b804a6f805cb66ff83d4930bd17ff,yes,IPTVX:exact_name
 Фильмач,rtv.300560a65014ec501a25b1f79df9ad90,no,no_current_programme
 Apple TV+Action Time,rtv.74bb437ef478a52f42198c50d4241dc7,no,no_current_programme
 Драматические фильмы,rtv.680dfe110840cf882437082b948578d6,no,no_current_programme
-Epic Media Love,rtv.21f3993ed8291b70208aa06c982c731f,no,no_current_programme
+Epic Media Love,rtv.21f3993ed8291b70208aa06c982c731f,yes,IPTVX:exact_name
 Epic Media Plus,rtv.0ed0696149c131d3a7349372d730d4e6,yes,IPTVX:exact_name
 Amazon Prime Video mans' club,rtv.99f8f1d827641b766de62fe9023642fa,no,no_current_programme
 Звездные войны,rtv.dcd36c7833f9431e6e6c902515c6c3ac,no,no_current_programme
@@ -88,10 +88,8 @@ HHQ,rtv.2d7fa51716500fba52586d594201777f,no,no_current_programme
 UTV,rtv.673b559e08f8b99d65a4e8fbbceb911b,yes,IPTVX:exact_name
 Звезда,rtv.5ab908fccfac5bb43ef2b1e4182256b0,yes,IPTVX:exact_name
 Сангат,rtv.dce1080977de5e89dcbd1dd24d014b4e,no,no_current_programme
-Волга,rtv.bed2dcda74004e4e9a61966d2848c027,yes,IPTVX:exact_name
 ЛТВ (Люберцы),rtv.067561b5754d0b7844762fa92939716b,yes,IPTVX:exact_name
 Канал 78,rtv.bbf23277dbd0dd0e6a623526d4c3f8c9,yes,IPTVX:exact_name
-Волга 24,rtv.e30732c0045af997cb7312822534522f,yes,IPTVX:exact_name
 Башкортостан 24,rtv.cf7e6ad2c24ce743b5b60478c176037b,yes,IPTVX:exact_name
 Абакан 24,rtv.7c5ae60686a94e04691f6917e1dec066,yes,IPTVX:exact_name
 Саратов 24,rtv.e07fffc5eb21f98a5ade09e825d7095a,yes,IPTVX:exact_name
@@ -115,7 +113,6 @@ UTV,rtv.673b559e08f8b99d65a4e8fbbceb911b,yes,IPTVX:exact_name
 НТС (Иркутск),rtv.b4c501ea4129408a3c195f9ae4359c0e,yes,IPTVX:exact_name
 Евразия,rtv.ce34005d3db841e15eecb7e31749adf6,yes,IPTVX:exact_name
 ТОЛК,rtv.0115cdc35fb5234242a89de98137dca9,yes,IPTVX:exact_name
-ННТВ,rtv.333f94ef9af118c0ac51006243053e07,yes,IPTVX:exact_name
 МТВ Волгоград,rtv.1839496ed8242ed47f5c540e25d4ba3f,yes,IPTVX:exact_name
 Енисей +4 (Орион),rtv.5835cd10c04311e400f2ed19b1b2fe8b,yes,EPG.ONE:exact_name
 БСТ,rtv.92aa15b4975d9f63c4e0b82e3b7af463,yes,IPTVX:exact_name
