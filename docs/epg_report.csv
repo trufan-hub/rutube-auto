@@ -178,10 +178,10 @@ TNT SPORTS 1 HD,rtv.3aa782bace452e7c4b9f81d767512147,no,no_current_programme
 Red Bull TV,rtv.45b30eef1b89857182b03db2c25631d9,yes,IPTVX:exact_name
 NBA TV,rtv.d01241e9fd2bc2d65dbf6d74cca02f89,yes,IPTVX:exact_name
 SKY SPORTS CRICKET,rtv.7c13a51576b9ff2601f08f5d57dd5169,yes,IPTVX:exact_name
-Sky Sports Golf,rtv.a7a17d6b994f02a80aebd69435266b58,yes,IPTVX:exact_name
+Sky Sports Golf,rtv.a7a17d6b994f02a80aebd69435266b58,yes,cached_previous_match
 Sky Sports Premier League,rtv.e5bacac3b8e730791d4cab20ae81cd8f,yes,cached_previous_match
-Sky Sports Racing,rtv.362d68a2d5d5b48dbf23522573e64d57,yes,IPTVX:exact_name
-Sky Sports Tennis,rtv.5f5dc9d64b43dfc740e92f2bdf2b0d38,yes,IPTVX:exact_name
+Sky Sports Racing,rtv.362d68a2d5d5b48dbf23522573e64d57,yes,cached_previous_match
+Sky Sports Tennis,rtv.5f5dc9d64b43dfc740e92f2bdf2b0d38,yes,cached_previous_match
 Sports Grid,rtv.afc3073ec3efc6cb70c88ce6acaf4344,no,no_current_programme
 TVS Classic Sports,rtv.9f28acb802549828d3ce7fbd8ecc17d3,no,no_current_programme
 beIN SPORTS XTRA Español,rtv.05550e441b09aeec53e60de66b6c47bf,no,no_current_programme
