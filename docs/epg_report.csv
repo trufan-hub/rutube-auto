@@ -20,6 +20,7 @@ Rutube TV,rtv.9ae8e8a6dc58bdad66190475f9872ecd,no,no_current_programme
 Документалки и шоу,rtv.eddcc86d1dee0b5def546ea388eb38ea,no,no_current_programme
 Animal Planet,rtv.4004c8f6817b9ae1bd0d418905ae2b02,yes,IPTVX:exact_name
 Discovery Channel,rtv.6422d62f7e1f87bc3aec45b462cd89ea,yes,IPTVX:exact_name
+Nat Geo Wild,rtv.c11af26c0ab831ce6c37a4888056479b,yes,IPTVX:exact_name
 Travel Channel HD,rtv.4196566bc9c3b7b854074ad1a9a2db36,yes,IPTVX:exact_name
 Investigation Discovery,rtv.a91d58870b9a0d23b2309d020ac4b354,yes,cached_previous_match
 National Geographic,rtv.2619fc295c16585ef018041d88f14db0,yes,IPTVX:exact_name
@@ -50,7 +51,7 @@ Fox Life,rtv.f27b804a6f805cb66ff83d4930bd17ff,yes,IPTVX:exact_name
 Apple TV+Action Time,rtv.74bb437ef478a52f42198c50d4241dc7,no,no_current_programme
 Драматические фильмы,rtv.680dfe110840cf882437082b948578d6,no,no_current_programme
 Epic Media Love,rtv.21f3993ed8291b70208aa06c982c731f,yes,IPTVX:exact_name
-Epic Media Plus,rtv.0ed0696149c131d3a7349372d730d4e6,yes,cached_previous_match
+Epic Media Plus,rtv.0ed0696149c131d3a7349372d730d4e6,yes,IPTVX:exact_name
 Amazon Prime Video mans' club,rtv.99f8f1d827641b766de62fe9023642fa,no,no_current_programme
 Звездные войны,rtv.dcd36c7833f9431e6e6c902515c6c3ac,no,no_current_programme
 Гарри Поттер,rtv.f6a3656e5ef574982994ddf2e5003341,no,no_current_programme
@@ -77,6 +78,7 @@ HHQ,rtv.2d7fa51716500fba52586d594201777f,no,no_current_programme
 Лен ТВ 24,rtv.dd022de9cc6c8af89409513fa0a6117a,yes,IPTVX:exact_name
 4 канал (Екатеринбург),rtv.c6f66b644424c117f41e48062719ceed,yes,IPTVX:exact_name
 РГВК Дагестан,rtv.fcafa0d358df671e4f7c61ca54c79bea,yes,IPTVX:exact_name
+РБК,rtv.88f6485ee28d56daf13302ac6fe3d931,yes,IPTVX:exact_name
 Таврия,rtv.a969ca8279415378bc8abd345fcfded9,yes,IPTVX:exact_name
 41 Регион,rtv.aff0a2b356d2e1eef55bdb868be4dcc3,yes,IPTVX:exact_name
 Вся Уфа,rtv.5a88a8d75565c5cdebeb11d87bfc61e9,yes,IPTVX:exact_name
