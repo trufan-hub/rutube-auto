@@ -142,7 +142,7 @@ UTV,rtv.673b559e08f8b99d65a4e8fbbceb911b,yes,IPTVX:exact_name
 Мультаташечки,rtv.25a96d214a176541fba1d342ac760ee9,no,no_current_programme
 Смайлик ТВ,rtv.2f052691c75d72b3ed7f3c33ea956a41,yes,IPTVX:exact_name
 Солнце,rtv.2dba20a8405e57935827cb5721c2b759,yes,IPTVX:exact_name
-Cartoon Network,rtv.d2119cfb95146b3983cf05c1fe35e66f,yes,EPG.ONE:exact_name
+Cartoon Network,rtv.d2119cfb95146b3983cf05c1fe35e66f,yes,cached_previous_match
 Ключайка,rtv.ed497bdb28846536f3928849f8f7e469,no,no_current_programme
 Музыкальные клипы,rtv.e7e04192431a24a750fd8704fa221461,no,no_current_programme
 Смотри Радио,rtv.18eda61a347b781dd765b410133ef33a,no,no_current_programme
