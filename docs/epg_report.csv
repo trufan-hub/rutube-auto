@@ -28,8 +28,8 @@ TLC,rtv.7c3d1a4cc0b4dff1176aa2dbb0b90000,yes,IPTVX:exact_name
 Первый библиотечный,rtv.0ec51e679d76f100fc9143dca1e8a197,no,no_current_programme
 Загородный International,rtv.406973c72e9d0449feef05ef7811ad01,yes,IPTVX:exact_name
 Тайна,rtv.a11c890a0ec0730ad33bdaaf2d244e1a,yes,IPTVX:exact_name
-Киножелезо,rtv.4965b7b928c4a143d708ab424be01d37,yes,IPTVX:exact_name
-Кинолаффка,rtv.3b7d1499da9396462bfd17282d758d30,yes,IPTVX:exact_name
+Киножелезо,rtv.4965b7b928c4a143d708ab424be01d37,yes,cached_previous_match
+Кинолаффка,rtv.3b7d1499da9396462bfd17282d758d30,yes,cached_previous_match
 Кино и Жизнь,rtv.09e51eefa939595a4ac67182c6fb3e4e,yes,IPTVX:exact_name
 Fox,rtv.bcf8e82a331067e567f765d65ed52b21,yes,IPTVX:exact_name
 Fox Life,rtv.f27b804a6f805cb66ff83d4930bd17ff,yes,IPTVX:exact_name
@@ -144,7 +144,7 @@ UTV,rtv.673b559e08f8b99d65a4e8fbbceb911b,yes,IPTVX:exact_name
 Мультаташечки,rtv.25a96d214a176541fba1d342ac760ee9,no,no_current_programme
 Смайлик ТВ,rtv.2f052691c75d72b3ed7f3c33ea956a41,yes,IPTVX:exact_name
 Солнце,rtv.2dba20a8405e57935827cb5721c2b759,yes,IPTVX:exact_name
-Cartoon Network,rtv.d2119cfb95146b3983cf05c1fe35e66f,yes,cached_previous_match
+Cartoon Network,rtv.d2119cfb95146b3983cf05c1fe35e66f,yes,IPTVX:exact_name
 Ключайка,rtv.ed497bdb28846536f3928849f8f7e469,no,no_current_programme
 Музыкальные клипы,rtv.e7e04192431a24a750fd8704fa221461,no,no_current_programme
 Смотри Радио,rtv.18eda61a347b781dd765b410133ef33a,no,no_current_programme
